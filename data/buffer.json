@@ -1,6 +1,1599 @@
 {
   "items": [
     {
+      "category": "safety",
+      "pubDate": "2026-12-28T04:35:00+09:00",
+      "title": "“교과서 속 삼권분립 지켜내자”… 중고생 2100명 국회앞 교복행진",
+      "snippet": "경찰은 안전사고에 대비해 대화경찰과 교통경찰, 기동대 등 200여 명을 현장에 배치했다. 전국 각지에서 모인 학생들은 공동선언문에서 “헌법재판소는 어떠한 정치적 외압에도 흔들림 없이 오직 헌법과 법률에 따라 이번...",
+      "domain": "donga.com",
+      "source": "동아일보",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772812?sid=102"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:34:00+09:00",
+      "title": "‘성탄절 비극’ 장흥 3남매 빈소, 이웃들이 지켜",
+      "snippet": "장흥군은 3남매와 삶의 터전을 잃은 부모를 위해 경제적 지원과 새 보금자리 마련에 나선다. 장흥군은 화재 피해 주민 지원 조례에 따라 기초생활수급 가구인 3남매의 부모에게 최대 1000만 원의 지원금을 지급할...",
+      "domain": "donga.com",
+      "source": "동아일보",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772786?sid=102"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:34:00+09:00",
+      "title": "이스라엘 반정부 시위 격화",
+      "snippet": "이스라엘 제2도시이며 경제 중심지인 텔아비브에서 26일 가디 아이젠코트 총리의 새 정부에 반대하며 고속도로를 점거한 극우 시위대를 이스라엘 보안 당국 요원들이 진압하고 있다. 베냐민 네타냐후 전 총리는 이날...",
+      "domain": "donga.com",
+      "source": "동아일보",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772785?sid=104"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:33:00+09:00",
+      "title": "9000피 뚫고 반토막 난 코스피… 美-이란 전쟁에 세계경제 휘청",
+      "snippet": "중수청은 부패, 경제, 마약 등 7개 분야에 한해서만 수사할 수 있어 수사에서 경찰의 역할이 한층 더... 경제난과 전력난에 성탄절 연휴까지 시위가 이어지며 민심이 흔들리고 있다. ⑦ 미-중-러 첫 정상회담, 그들만의...",
+      "domain": "donga.com",
+      "source": "동아일보",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772773?sid=102"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:33:00+09:00",
+      "title": "“코로나때가 더 나아” 대출 연체율 최고, 투잡 뛰는 자영업자들",
+      "snippet": "김상봉 한성대 경제학과 교수는 “폐업이나 업종 전환 등을 지원하는 정책을 통해 잠재력을 가진 자영업자들이 다양한 산업으로 재배치될 수 있도록 해야 한다”라고 말했다.",
+      "domain": "donga.com",
+      "source": "동아일보",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772774?sid=101"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:33:00+09:00",
+      "title": "중수-공소청 시대, 달라진 형사체계 전략 설계",
+      "snippet": "지난해에도 19년간 수사부서에서 근무한 윤희석 수석전문위원과 경제범죄 및 해킹 등 사이버범죄 수사 업무를 담당해 온 김형주 변호사(13회) 등 경찰 출신 전문가를 영입했다. 특사경을 두고 있거나 조사 권한이 있는...",
+      "domain": "donga.com",
+      "source": "동아일보",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772764?sid=102"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:33:00+09:00",
+      "title": "성과 급한 트럼프, 마두로 축출때처럼 쿠바 공격 위협",
+      "snippet": "정권 붕괴 후 정치적 혼란은 물론 경제 재건과 대규모 난민 사태까지 미국이 고스란히 떠안게 된다면 전략적... 특히 미국은 마두로 정권 붕괴 뒤 쿠바의 주요 원유 공급원을 차단하며 경제 압박을 강화해 왔다. 만성적...",
+      "domain": "donga.com",
+      "source": "동아일보",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772778?sid=104"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:33:00+09:00",
+      "title": "[알립니다]동아일보 월 구독료 2만5000원으로 조정합니다",
+      "snippet": "다른 신문사들의 구독료 인상에도 불구하고, 본보는 독자분들의 경제적 부담을 고려해 기존 구독료를 유지해 왔습니다. 그러나 계속되는 비용 증가로 구독료 조정이 불가피해졌습니다. 본보는 이번 구독료 인상을...",
+      "domain": "donga.com",
+      "source": "동아일보",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772777?sid=102"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:33:00+09:00",
+      "title": "탄생 133주년 마오쩌둥 고향 몰려든 中청년들[지금, 여기]",
+      "snippet": "다만 최근 젊은 층에서 확산되는 마오 전 주석에 대한 추앙 열기는 중국의 경제 상황과도 맞물려 있다는 분석이 나온다. 영국 BBC방송은 올 9월 마오 전 주석 사망 50주년 당시 보도에서 중국 청년들이 취업난과 빈부격차...",
+      "domain": "donga.com",
+      "source": "동아일보",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772783?sid=104"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T04:33:00+09:00",
+      "title": "中부동산 위기에 세계 집값 최장기 하락세",
+      "snippet": "중국의 부동산 시장 위기와 세계적인 금리 상승 여파로 가계의 구매 여건이 악화하면서 세계 실질 주택... 주택 공급 과잉과 부동산 개발업체의 재정난, 소비심리 위축, 인구 구조 악화 등이 복합적으로 작용한...",
+      "domain": "donga.com",
+      "source": "동아일보",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772782?sid=104"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T04:33:00+09:00",
+      "title": "헌법-조세… 재건축부담금 대응 드림팀 준비",
+      "snippet": "부담금 산정 기준과 부과의 적법성 등을 둘러싼 법적 분쟁이 본격화할 것으로 보고 헌법·조세·건설부동산... 부담금 예정액이 사전 통지되면 건설부동산·조세·회계 분야 전문가들이 산정 내역을 면밀히 들여다본다....",
+      "domain": "donga.com",
+      "source": "동아일보",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772767?sid=102"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T04:33:00+09:00",
+      "title": "전자주총 시대, 빈틈없는 법률 안전망 짠다",
+      "snippet": "정 변호사는 M&A를 비롯해 국내외 부동산·대체투자 분야에서 전문성을 쌓아 왔다. 팀에는 신현식(27기), 장선... 김병일 변호사는 부동산 개발금융과 자산유동화, 특수금융 전문가다. 노석준 변호사는 2018년 국내 최초로...",
+      "domain": "donga.com",
+      "source": "동아일보",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772765?sid=102"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:32:00+09:00",
+      "title": "경영권 안정-기업가치 제고 ‘두 토끼’ 잡는다",
+      "snippet": "인공지능(AI)과 경제·데이터 분석 역량을 법률 자문에 접목한 것도 특징이다. 태평양은 법률 특화 AI인 하비... 태평양 경제·데이터 분석센터 소속 경제학 및 데이터 과학 전문가들과 협업해 주주 영향평가 보고서를...",
+      "domain": "donga.com",
+      "source": "동아일보",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772760?sid=102"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:32:00+09:00",
+      "title": "[패트롤] 구리시의회-군포시의회-안양시의회-하남시의회",
+      "snippet": "구리=에너지경제신문 강근주기자 이경희 구리시의회 의원은 지난 21일 열린 김형수 구리시청소년재단... 군포=에너지경제신문 강근주기자 군포시의회가 2027년 의회 운영 방침과 의정활동 각오를 담은 사자성어로...",
+      "domain": "ekn.kr",
+      "source": "ekn.kr",
+      "link": "https://www.ekn.kr/web/view.php?key=20261228020238508"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:32:00+09:00",
+      "title": "선례 없는 공정거래 분쟁… 전문가 150여 명 ‘새 법리’ 개척",
+      "snippet": "계량 경제 분야 석·박사급 전문가와 공인회계사 등으로 구성된 자체 경제·회계분석팀을 갖추고 있다는 점도 김앤장만의 강점이다. 공정거래 사건의 주요 쟁점을 실증적으로 분석할 수 있는 인프라를 갖추고 있는 것이다....",
+      "domain": "donga.com",
+      "source": "동아일보",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772756?sid=102"
+    },
+    {
+      "category": "bitcoin",
+      "pubDate": "2026-12-28T04:32:00+09:00",
+      "title": "코인원 거래소 고래들이 선택한 가상화폐는…",
+      "snippet": "금일인 12월 28일을 기준으로 코인원 거래소 큰손 투자자들이 최근 24시간 동안 가장 많이 매수한 가상화폐는 '비트코인'이다. 코인원 큰손 투자자 기준은 월 평균 거래대금 상위 100명을 기준으로 한다. '엑스알피(리플)...",
+      "domain": "khgames.co.kr",
+      "source": "khgames.co.kr",
+      "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311731"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:31:00+09:00",
+      "title": "\"종말론적 아름다움은 보편적\"… 사회학자가 예술에서 읽어낸 '비움'의...",
+      "snippet": "물론 그는 전쟁, 독재, 급격한 경제성장 등을 겪은 한국에서 케노시스가 확산하기는 쉽지 않다고 인정한다. 다만 냉소하지는 않는다. 기후위기에 대한 책임감으로 비출생을 택한 청년 여성들을 다룬 올해 논문에서 그는...",
+      "domain": "hankookilbo.com",
+      "source": "한국일보",
+      "link": "https://n.news.naver.com/mnews/article/469/0000973893?sid=103"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:31:00+09:00",
+      "title": "3,500억 달러 대미투자, 국민은 얼마나 알고 있나? [김양희의 경제안보...",
+      "snippet": "편집자주경제와 안보의 경계가 흐릿하거나 긴밀히 맞물려 돌아가는 이 시대에, <김양희의 경제안보>는 국내외에서 나타나는 복잡한 문제들을 경제안보라는 독법으로 읽어내 그로부터 우리가 취해야 할 실천적 함의를...",
+      "domain": "hankookilbo.com",
+      "source": "한국일보",
+      "link": "https://n.news.naver.com/mnews/article/469/0000973896?sid=110"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:31:00+09:00",
+      "title": "산은 이전 땐 \"시장 있는 곳에 있어야\"… 민주당, 한은엔 다른 잣대?",
+      "snippet": "안동현 서울대 경제학부 교수는 \"산은은 기업을 대상으로 정책금융을 수행하고, 한은은 은행 등 금융기관과 밀접한 관계를 맺고 있다는 점에서 오히려 금융시장 접근성이 더 중요하다\"고 지적했다. 이 대통령은 전날 엑스...",
+      "domain": "hankookilbo.com",
+      "source": "한국일보",
+      "link": "https://n.news.naver.com/mnews/article/469/0000973886?sid=101"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:31:00+09:00",
+      "title": "나이 들수록 ‘어디에 사느냐’ 중요… 뇌 건강에 좋은 동네 특징은",
+      "snippet": "나이, 교육 수준, 경제적 여건 등 인지기능에 영향을 미칠 수 있는 요인을 고려한 뒤에도 이러한 연관성이 나타났다. 연구팀은 자연환경뿐 아니라 생활 편의시설에 대한 접근성도 중요할 수 있다고 했다. 녹지가 부족한...",
+      "domain": "health.chosun.com",
+      "source": "health.chosun.com",
+      "link": "https://n.news.naver.com/mnews/article/346/0000120956?sid=103"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:30:00+09:00",
+      "title": "[N2 모닝 경제 브리핑-12월 28일] 美 증시, ‘산타랠리’ 기대에 3대 지...",
+      "snippet": "주요 경제부처 일정(28일) [재정경제부] 1차관 주가 누르기 방지 전문가 TF 킥오프 회의(비공개, 8시) 1차관 하반기 청년인턴 수료식(비공개, 13시20분) 2026년을 빛낸 정책 MVP 선정(10시) 주가 누르기 방지 전문가 TF...",
+      "domain": "news2day.co.kr",
+      "source": "news2day.co.kr",
+      "link": "https://www.news2day.co.kr/article/20261226500058"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:30:00+09:00",
+      "title": "\"기름은 비싸서 목욕 때만 트는데\"… 연탄 보조금 반토막에 우는 '연탄...",
+      "snippet": "이어 \"경제적으로 어려운 이들에게는 저렴한 연탄 난방이 필요하다\"며 \"이산화탄소 배출을 줄인다는 명목으로 산업용·발전용보다 배출량이 훨씬 적은 서민 난방용 연탄까지 너무 옥죄지 말아달라\"고 덧붙였다.",
+      "domain": "hankookilbo.com",
+      "source": "한국일보",
+      "link": "https://n.news.naver.com/mnews/article/469/0000973874?sid=102"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T04:30:00+09:00",
+      "title": "치매 요양비 4억…어머니 집 팔려고 했는데 자녀 마음대로 못 판다 [중·...",
+      "snippet": "예금이나 보험금을 인출하거나 부동산을 처분하는 일은 원칙적으로 재산목록을 제출한 뒤 후견인의 권한 범위에서 처리한다. 긴급히 필요한 경우에는 목록 작성 전에도 재산에 관한 권한을 행사할 수 있다. 후견인이...",
+      "domain": "hankookilbo.com",
+      "source": "한국일보",
+      "link": "https://n.news.naver.com/mnews/article/469/0000973878?sid=110"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:28:00+09:00",
+      "title": "[칼럼] 주인은 농업인 조합원인데, 이사는 정부가 정한다?",
+      "snippet": "지역경제 육성은 같은 제123조의 제2항에 있다. 하지만 제2항을 이행하기 위해 제5항을 어겨도 좋다는 말은... 그런데 농협의 유통은 농협경제지주가, 금융은 농협금융지주와 농협은행이 맡고 있다. 2012년 신용사업과...",
+      "domain": "farminsight.net",
+      "source": "farminsight.net",
+      "link": "https://www.farminsight.net/news/articleView.html?idxno=17445"
+    },
+    {
+      "category": "bitcoin",
+      "pubDate": "2026-12-28T04:24:00+09:00",
+      "title": "프롬(PROM), 레버리지 축소에도 11% 급등…선물 쏠림·고래 집중 주의",
+      "snippet": "비트코인(BTC·6,758만 원), 이더리움(ETH·216만 원), 엑스알피(리플·XRP·1,085원), 솔라나(SOL·8만2,300원) 등 주요 코인이 -0.09~+1.73% 등락에 그친 흐름과 대조된다. 반등 이면에는 현물을 크게 웃도는 파생상품...",
+      "domain": "jemin.com",
+      "source": "jemin.com",
+      "link": "https://www.jemin.com/news/articleView.html?idxno=855624"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:22:00+09:00",
+      "title": "가격 인상에 거리낌 없어...美 연준 물가잡기 새 복병",
+      "snippet": "관세와 에너지 가격 상승 등 잇따른 경제적 충격을 계기로 기업들의 가격 인상이 일상화하면서 인플레이션... 이처럼 지난 6년간 이어진 경제적 충격으로 기업들의 가격 인상이 일상화할 위험이 커졌다는 게 WSJ의...",
+      "domain": "biz.sbs.co.kr",
+      "source": "biz.sbs.co.kr",
+      "link": "https://n.news.naver.com/mnews/article/374/0000551521?sid=101"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:22:00+09:00",
+      "title": "'증거의 딜레마' AI 안전의 역설…증거를 기다리면 너무 늦는다",
+      "snippet": "일자리의 변화와 경제적 불평등, 소수 기업에 대한 기술과 권력의 집중, 정보 생태계의 혼란 등이 이에 해당한다.이러한 위험 가운데 이미 발생하고 있는 피해와 미래에 발생할 가능성이 제기된 위험은 구분해 살펴야...",
+      "domain": "kor.theasian.asia",
+      "source": "kor.theasian.asia",
+      "link": "http://kor.theasian.asia/archives/426574"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:20:00+09:00",
+      "title": "내년 월가 강타할 '만약에' 시나리오",
+      "snippet": "거시경제 및 시장 전망에서는 미국의 인플레이션이 급격히 하락하면서 미국 국채 가격이 상승할 것으로... 몽쇼 CIO는 이번 보고서가 확정된 예측이 아니라 “금융시장이 미처 예상하지 못한 잠재적 거시경제·지정학...",
+      "domain": "biz.sbs.co.kr",
+      "source": "biz.sbs.co.kr",
+      "link": "https://n.news.naver.com/mnews/article/374/0000551519?sid=101"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:20:00+09:00",
+      "title": "[사설] 노란봉투법으로 과부하 노동위, 심판 역량 강화해야",
+      "snippet": "<대한경제>에 따르면 전국 노동위에 접수된 부당해고 등 심판사건은 2021년 1만4008건에서 올해 11월까지 2만7504건으로 5년 새 두 배 가까이 늘었다. 처리기간이 90일을 초과한 일반 심판사건도 2022년 1662건에서 지난해...",
+      "domain": "dnews.co.kr",
+      "source": "dnews.co.kr",
+      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612271530131990895"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T04:20:00+09:00",
+      "title": "제니, 200억에 산 옛 대사관 부지에 562평 빌딩 짓는다",
+      "snippet": "제니가 해당 부동산을 매입한 시기는 지난해 5월이다. 토지와 건물을 총 200억원에 사들인 뒤 같은 해 12월... 제니가 서울 용산구에서 매입한 것으로 알려진 부동산 2곳의 매입 가격은 총 250억원이다. 동빙고동 옛...",
+      "domain": "fnnews.com",
+      "source": "파이낸셜뉴스",
+      "link": "https://n.news.naver.com/mnews/article/014/0005625111?sid=101"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-28T04:20:00+09:00",
+      "title": "도공, 중소기업 기술개발 지원사업 착수",
+      "snippet": "교각 스마트 거푸집ㆍ안전점검 AI글래스ㆍ비탈면 점검 로봇 내년 1월 11일까지 개발신청접수…과제별 12억 투입 한국도로공사가 중소기업 기술개발 지원을 통해 안전사고 예방을 위한 교각 코핑부 스마트 거푸집, 현장...",
+      "domain": "dnews.co.kr",
+      "source": "dnews.co.kr",
+      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612271655037780903"
+    },
+    {
+      "category": "bitcoin",
+      "pubDate": "2026-12-28T04:20:00+09:00",
+      "title": "Paribu, 탈취 연관 지갑에 남은 ETH 80% 반환 요구…나머지 20%는 포기하...",
+      "snippet": "비트코인·앱토스·수이 네트워크가 먼저 문을 열었으며 단계적 재개는 튀르키예 시간 오후 8시 22분에 끝났다. 거래는 사고 내내 멈추지 않았다.ETH 6,718개는 17개 지갑에 정지…반환 요청과 법적 대응조사팀은...",
+      "domain": "wikitree.co.kr",
+      "source": "wikitree.co.kr",
+      "link": "https://www.wikitree.co.kr/articles/1186804"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:18:00+09:00",
+      "title": "[아시아 오늘의 역사·12.28] 인도 국민회의 창립(1885)·동양척식주식회...",
+      "snippet": "일제의 식민지 경제 수탈을 상징하는 동양척식주식회사. 1908년 12월 28일 설립됐으며, 18년 뒤인 1926년... 한국의 토지와 농업자원을 장악하고 일본인의 이주를 지원하는 식민지 경제 수탈의 핵심 기관이었다.1925년...",
+      "domain": "kor.theasian.asia",
+      "source": "kor.theasian.asia",
+      "link": "http://kor.theasian.asia/archives/427226"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:18:00+09:00",
+      "title": "[통신원 리포트] 졸업장보다 '기술'…나이지리아 청년실업 해법으로 떠...",
+      "snippet": "이론 위주의 교실 수업에서 벗어나 현장 중심의 실용 기술을 익히는 것이 경제적 자립으로 가는 지름길이 될 수 있다는 분석이지만, 열악한 교육 환경과 사회적 편견 해소 등...",
+      "domain": "the-today.com",
+      "source": "the-today.com",
+      "link": "https://www.the-today.com/news/articleView.html?idxno=95773"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:16:00+09:00",
+      "title": "최대 14조 크루즈·7957억 벌크선…연말 수주 뒤엔 AI·자본 계산서",
+      "snippet": "독일 경제에너지부 발표와 도이체벨레(2026년 12월 21일), 호주 해사 매체 베어드 마리타임(12월 22일) 보도에 따르면 독일 마이어베르프트는 스위스 MSC크루즈와 크루즈선 4척 확정 건조 계약을 맺었다. 추가 옵션 2척을...",
+      "domain": "g-enews.com",
+      "source": "g-enews.com",
+      "link": "https://www.g-enews.com/view.php?ud=2026122717510831fbbec65dfb_1"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:14:00+09:00",
+      "title": "\"주한미군 철수? 무역 적자 줄이려는 '협상 카드'...앞으로 관세든 투자...",
+      "snippet": "미국 쪽엔 러트닉 상무장관이 현장에서 추가 배석했지만 우리 쪽엔 경제 라인이 없었고, 트럼프 대통령은... 중국도 유엔 결의안에 따른 제재를 노골적으로 무시하지 않아서 북중 정상회담이 있어도 경제 협력은 제한될...",
+      "domain": "jbsori.com",
+      "source": "jbsori.com",
+      "link": "http://www.jbsori.com/news/articleView.html?idxno=18429"
+    },
+    {
+      "category": "bitcoin",
+      "pubDate": "2026-12-28T04:14:00+09:00",
+      "title": "테더(USDT) 트론(TRX) 계약량 911억8,000만 개…유통량 888억5,600만 개와...",
+      "snippet": "코인글래스 집계에서 트론 선물 미결제약정은 약 2억2,500만 달러로 바이낸스와 바이비트가 절반을 차지했다. 27일 0시(협정세계시) 펀딩비는 -0.004438%다. 8시간 전 +0.000203%에서 마이너스로 돌아섰다. 하루...",
+      "domain": "jemin.com",
+      "source": "jemin.com",
+      "link": "https://www.jemin.com/news/articleView.html?idxno=855622"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:06:00+09:00",
+      "title": "美 데이터센터 232건, 전력난보다 주민 반대·허가 중단에 멈췄다",
+      "snippet": "미국 경제방송 CNBC는 9월 15일 아마존웹서비스가 이란의 드론 공격으로 피해를 본 바레인과 아랍에미리트 일부 시설의 서비스를 복구할 수 없다고 밝혔다고 보도했다. 공격이 있은 지 6개월이 지난 시점이었다....",
+      "domain": "g-enews.com",
+      "source": "g-enews.com",
+      "link": "https://www.g-enews.com/view.php?ud=20261227174521510fbbec65dfb_1"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T04:05:00+09:00",
+      "title": "[사설]매물 증가에 가려진 임대 공급의 그늘",
+      "snippet": "부동산 정보업체 아실에 따르면 지난 26일 기준 서울 아파트 전세 매물은 1년 전보다 4.2% 줄었다. 지역별... 한국부동산원에 따르면 지난달 서울 아파트 전세 가격과 월세 가격은 1년 전보다 각각 10%가량 올랐다. 월세...",
+      "domain": "mt.co.kr",
+      "source": "머니투데이",
+      "link": "https://n.news.naver.com/mnews/article/008/0005460596?sid=110"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:02:00+09:00",
+      "title": "[통찰추호] 인천의 겨울을 녹이는 박찬대표 애민 행보…\"리더십은 낮은...",
+      "snippet": "도시의 발전을 위해 대형 사업을 추진하고 경제적 경쟁력을 높이는 일도 중요하다. 그 성과가 시민 한 사람 한 사람의 일상에 스며들도록 하는 것 역시 애향의 실천이다. 박 시장이 송림동 제설전진기지에서 겨울철...",
+      "domain": "beyondpost.co.kr",
+      "source": "beyondpost.co.kr",
+      "link": "http://www.beyondpost.co.kr/view.php?ud=2026122717004468304c878f8fa1_30"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:01:00+09:00",
+      "title": "용인시산업진흥원, 기후테크 기업 4곳 '약 2000만원' 펀딩 성공",
+      "snippet": "이 사업은 진흥원이 경기지방중소벤처기업청, 성남산업진흥원, 경기창조경제혁신센터, 와디즈와 공동으로 추진했다. 기후위기 대응 기술과 제품을 보유한 기업이 온라인에서 다수 소비자로부터 사업화 자금을...",
+      "domain": "etnews.com",
+      "source": "etnews.com",
+      "link": "https://n.news.naver.com/mnews/article/030/0003501130?sid=102"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:01:00+09:00",
+      "title": "오픈AI 사장 \"AI코드도 개발자 책임…정부·민간 안보표준 시급\"",
+      "snippet": "그레그 브록먼 오픈AI 사장은 27일(현지시간) 공개된 미 경제전문지 포천과의 인터뷰에서 \"개발자는 '무슨 일이 일어나고 있는지 이해하고 있으며 문제가 발생하면 이를 해결해야 할 책임은 나에게 있다'고 느껴야 한다\"고...",
+      "domain": "yna.co.kr",
+      "source": "연합뉴스",
+      "link": "https://n.news.naver.com/mnews/article/001/0016522253?sid=104"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:00:00+09:00",
+      "title": "임금피크제보다 고용 유연화로 청년들 선택지 넓혀야",
+      "snippet": "지난 20일에는 경제부총리를 단장으로 하는 '상생 고용추진단'(가칭)을 꾸리기로 했다. 정년 연장이 노동시장에 미칠 영향을 점검하기 위해서다. 당정이 뒤늦게 청년 달래기에 나서자 한국노총은 \"청년 대책은 청년...",
+      "domain": "sidae.com",
+      "source": "sidae.com",
+      "link": "https://n.news.naver.com/mnews/article/417/0001169325?sid=102"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:00:00+09:00",
+      "title": "대미 무역장벽 조사 끝낸 中…조사결과 발표는 보류",
+      "snippet": "앞서 미국 무역대표부(USTR)는 3월12일 '과잉 생산'을 이유로 중국 등 16개 경제주체(국가)를 상대로 301조 조사를 개시했고, 이튿날에는 '강제 노동 상품 수입을 유효하게 금지하지 않았다'는 이유로 중국 등 60개 경제주체를...",
+      "domain": "biz.sbs.co.kr",
+      "source": "biz.sbs.co.kr",
+      "link": "https://n.news.naver.com/mnews/article/374/0000551515?sid=101"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T04:00:00+09:00",
+      "title": "[김대호 인물] 머스크 효과...트럼프 계좌 폭발",
+      "snippet": "정치·경제적 파장과 계층 간 정보 격차 이번 대규모 기부를 두고 현지 언론과 금융권에서는 다양한 사실 관계와 평가가 교차하고 있다. 포브스는 스페이스X의 주식 기부가 계좌 활성화의 촉진제가 된 현상을 두고...",
+      "domain": "g-enews.com",
+      "source": "g-enews.com",
+      "link": "https://www.g-enews.com/view.php?ud=202612280352142421906806b77b_1"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T03:57:00+09:00",
+      "title": "카리브 국가들, 美·쿠바 중재 제안…\"군사 충돌 막아야\"",
+      "snippet": "이를 통해 군사적 충돌을 방지하고 쿠바의 경제·정치적 정상화를 위한 여건을 조성하겠다는 것이다. 또한 지도자들은 \"외부 세력이 지역을 불안정하게 만드는 어떠한 행동도 삼가야 한다\"고 촉구했다. 쿠바에 거주하는...",
+      "domain": "newsis.com",
+      "source": "뉴시스",
+      "link": "https://n.news.naver.com/mnews/article/003/0014408651?sid=104"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T03:52:00+09:00",
+      "title": "[기획시리즈:유럽의 전쟁] 실전 군사력 비교...나토+우크라이나 vs 러시...",
+      "snippet": "이는 연방 총세출의 약 35%에 달하는 수치로, 국가안보 예산까지 합치면 세출의 44%가 전쟁과 치안 유지에 투입되는 극단적 전시 경제 체제다. 우크라이나 역시 국가 경제가 감당하기 버거운 수준의 자원을 국방에...",
+      "domain": "g-enews.com",
+      "source": "g-enews.com",
+      "link": "https://www.g-enews.com/view.php?ud=20261228034104411120990b2dc5_1"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T03:52:00+09:00",
+      "title": "\"외국자본의 日 기업 인수 67조원…8년 만에 최대\"",
+      "snippet": "닛케이는 미국과 중국의 경제 패권을 둘러싼 갈등이 심화하면서 중국으로 투입이 어려워진 외국계 펀드 등의 자금이 일본 기업으로 향한 결과라고 분석했습니다. 일본 대기업들이 비핵심 사업을 매각하려는...",
+      "domain": "biz.sbs.co.kr",
+      "source": "biz.sbs.co.kr",
+      "link": "https://n.news.naver.com/mnews/article/374/0000551513?sid=101"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T03:50:00+09:00",
+      "title": "中 웨이퍼 가공 장비 수입, 말레이시아·싱가포르산 비중 9.8%서 32%로",
+      "snippet": "싱가포르 경제개발청이 6월 10일 공개한 자료에 따르면 미국 어플라이드 머티어리얼즈는 탐피니스에 새 생산·연구 단지를 마련해 싱가포르 내 첨단 클린룸 수용 능력을 종전의 두 배 넘게 늘렸다. 먼지 등 오염 물질을...",
+      "domain": "g-enews.com",
+      "source": "g-enews.com",
+      "link": "https://www.g-enews.com/view.php?ud=20261227173939340fbbec65dfb_1"
+    },
+    {
+      "category": "bitcoin",
+      "pubDate": "2026-12-28T03:46:00+09:00",
+      "title": "2027년 AI 규제 강화 전망…암호화폐와 공개 모델 결합 주목",
+      "snippet": "이더리움은 보안 수요 증가에 힘입어 비트코인 대비 소폭 상승할 것으로 예상됐다. 12월 25일(현지시간) 뱅크리스의 2027년 전망 방송에서 데이비드 호프먼 뱅크리스 공동창업자는 정부가 공개 가중치 AI를 통제하려 할수록...",
+      "domain": "tokenpost.kr",
+      "source": "토큰포스트",
+      "link": "https://www.tokenpost.kr/news/cryptocurrency/460981"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T03:44:00+09:00",
+      "title": "'인상·인하' '긴축·완화' 문구 없이… 원론적 내용만 담아",
+      "snippet": "한은의 물가관리 목표(2%) 수준을 웃도는 고물가가 내년에도 상당기간 이어지고 경제성장률이 4%를 넘어설... 통화정책의 예측 가능성을 높여 경제주체들이 통화정책방향에 대한 합리적 기대를 형성할 수 있도록 하기...",
+      "domain": "mt.co.kr",
+      "source": "머니투데이",
+      "link": "https://n.news.naver.com/mnews/article/008/0005460589?sid=101"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T03:42:00+09:00",
+      "title": "트럼프 \"소말리아로 송금 금지\"…이민자 압박 확대",
+      "snippet": "송금 제한이 현실화할 경우 소말리아 경제에도 타격이 불가피할 전망이다. 소말리아 중앙은행의 연례보고서에 따르면 지난해 해외에서 유입된 개인 송금액은 약 31억3000만달러로 국내총생산(GDP)의 24%에 달했다. 송금...",
+      "domain": "view.asiae.co.kr",
+      "source": "아시아경제",
+      "link": "https://n.news.naver.com/mnews/article/277/0005861254?sid=104"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T03:34:00+09:00",
+      "title": "미, 쿠바 군사 개입 가능성?…의회서 여야 모두 반대 확산",
+      "snippet": "대쿠바 석유 공급 차단과 경제 제재로 쿠바의 경제난과 인도주의적 위기가 심화한 가운데, 최근에는 군사적 압박도 강화하는 양상입니다. 미 국방부는 이달 들어 쿠바 관타나모만 미 해군기지에서 군사훈련을 하기 위해...",
+      "domain": "sbs.co.kr",
+      "source": "SBS",
+      "link": "https://n.news.naver.com/mnews/article/055/0001413475?sid=104"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T03:34:00+09:00",
+      "title": "[지윤철학원의 오늘의 운세] 2026년 12월 28일 월요일 띠별 운세",
+      "snippet": "71, 59년생 눈여겨보던 부동산이 알맞은 값에 나와 계약까지 순조롭다. 47, 35년생 말없이 손을 잡아 주는 가족이 있어 시린 마음이 포근해진다. 운세지수 88%. 금전 90 건강 85 애정 90 ※ 본 자료의 저작권은...",
+      "domain": "news2day.co.kr",
+      "source": "news2day.co.kr",
+      "link": "https://www.news2day.co.kr/article/20261225500032"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T03:26:00+09:00",
+      "title": "[휴머노이드의 변신 ①] 현대차 아틀라스, 98% 해내도 20분마다 도움…...",
+      "snippet": "한국 정부가 2025년 9월 10일 발표한 '초혁신경제 선도 프로젝트' 추진계획을 보면, 탄화규소 전력반도체의 기술자립률은 당시 약 10%였고 2030년 목표가 20%다. 메모리에서 거둔 성과와는 온도 차가 있다. 로봇 부품, 안보의...",
+      "domain": "g-enews.com",
+      "source": "g-enews.com",
+      "link": "https://www.g-enews.com/view.php?ud=202612271727009572fbbec65dfb_1"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T03:16:00+09:00",
+      "title": "[유럽 재무장과 K방산] 폴란드가 만드는 천무 유도탄…한화는 2조 3651억...",
+      "snippet": "EU는 방산대출 지원 사업에서 EU 회원국과 우크라이나, 유럽경제지역에 참여하는 유럽자유무역연합 회원국 이외 지역에서 조달한 부품의 원가 비중을 원칙상 35% 이하로 제한한다. 폴란드는 한국산 무기를 운용하는...",
+      "domain": "g-enews.com",
+      "source": "g-enews.com",
+      "link": "https://www.g-enews.com/view.php?ud=202612271651107688fbbec65dfb_1"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T03:12:00+09:00",
+      "title": "李대통령 \"일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것\"",
+      "snippet": "\" 이재명 대통령은 27일 엑스(X·옛 트위터)에 '망국적 부동산 투기 공화국은 반드시 바로잡아야 하고, 또... 더불어 \"나라를 망치고 서민들의 내 집 마련 꿈을 해치는 부동산 투기는 청산돼야 한다\"며 \"국민들께서 그럴 힘, 즉...",
+      "domain": "tfmedia.co.kr",
+      "source": "tfmedia.co.kr",
+      "link": "https://www.tfmedia.co.kr/news/article.html?no=210139"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T03:10:00+09:00",
+      "title": "비트코인 근본적 '신뢰 위기' 올 수 있다",
+      "snippet": "26일(현지시간) 미 경제지 포브스는 \"사토시가 보유한 약 500억달러(약 67조원) 상당의 비트코인 110만개 중 일부를 옮기거나 현금화할 것이라는 전망이 나왔다\"고 보도했습니다. 실제로 예측 플랫폼 폴리마켓에서는...",
+      "domain": "biz.sbs.co.kr",
+      "source": "biz.sbs.co.kr",
+      "link": "https://n.news.naver.com/mnews/article/374/0000551512?sid=104"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T03:10:00+09:00",
+      "title": "[패트롤] 남양주시의회-안양시의회-양평군의회-의정부시의회",
+      "snippet": "남양주=에너지경제신문 강근주기자 남양주시의회는 지난 26일 다산동 소재 다이닝몽드에서 열린... 안양=에너지경제신문 강근주기자 안양시의회는 제316회 제2차 정례회 제2차 본회의에서 '지방정부 재정 안정화 및 서민...",
+      "domain": "ekn.kr",
+      "source": "ekn.kr",
+      "link": "https://www.ekn.kr/web/view.php?key=20261228020198507"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T03:06:00+09:00",
+      "title": "[사설] 한은 이전이 행정수도 완성이면 경제수도 완성은?",
+      "snippet": "그때 등장한 말이 경제수도다. 혁신도시의 보상 개념으로 등장했다. 그런데 나라에는 이게 효자다. 2차 공공기관 이전이 시작됐다. 23일 이전·추진 대상 기관이 발표됐다. 염려했던 것은 ‘경제수도’ 파기다. 발표...",
+      "domain": "kyeonggi.com",
+      "source": "kyeonggi.com",
+      "link": "https://n.news.naver.com/mnews/article/666/0000138384?sid=110"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T03:05:00+09:00",
+      "title": "韓銀 \"물가 오름세\"… 내년 상반기도 긴축",
+      "snippet": "지난달 한은이 수정 경제전망에서 제시한 내년 소비자물가 상승률 전망치는 2.4%(상반기 2.5%, 하반기 2.3%)다. 2% 후반으로 예상되는 올해보다 물가 상승세가 둔화하겠지만 여전히 한은의 목표(2%)를 상회하는 수준이다....",
+      "domain": "mt.co.kr",
+      "source": "머니투데이",
+      "link": "https://n.news.naver.com/mnews/article/008/0005460584?sid=101"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T03:00:00+09:00",
+      "title": "“마스터스 다녀온 뒤로 초록색 좋아져…언젠가 꼭 정상에 서고 싶어”",
+      "snippet": "그걸 입으면 누구나 범접할 수 없는 ‘골프짱’이 된 느낌, 인생을 다 이룬 기분일 것 같아요.” 임성재(28·CJ)는 최근 경기 성남의 남서울CC 제2연습장에서 서울경제신문과 만나 그린 재킷을 향한 변함없는 갈망을 이같이...",
+      "domain": "sedaily.com",
+      "source": "서울경제",
+      "link": "https://m.sports.naver.com/golf/article/011/0004696954"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T03:00:00+09:00",
+      "title": "남녀 다른 신혼부부 공제액… 내년부터 격차 해소",
+      "snippet": "성평등부 관계자는 \"혼인지원금은 세제혜택을 받기 어렵던 대상까지 포괄하도록 지원방식을 전환한 것\"이라며 \"혼인 초기에 경제적 부담을 덜어주는 정책효과를 높일 수 있을 것으로 기대한다\"고 말했다.",
+      "domain": "mt.co.kr",
+      "source": "머니투데이",
+      "link": "https://n.news.naver.com/mnews/article/008/0005460577?sid=102"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T03:00:00+09:00",
+      "title": "\"비싸도 사더라\" 기업들 배짱장사… 美 '고물가' 굳어진다",
+      "snippet": "코로나19 팬데믹과 관세, 전쟁 등에 따른 경제충격을 소화하는 과정에서 이들의 가격책정 방식이 근본적으로... WSJ는 기업들의 이런 변화가 팬데믹 이후 반복된 경제충격과 맞물린다고 짚었다. 과거엔 기업들이...",
+      "domain": "mt.co.kr",
+      "source": "머니투데이",
+      "link": "https://n.news.naver.com/mnews/article/008/0005460582?sid=101"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T02:56:00+09:00",
+      "title": "\"9조 6294억 금융지원의 힘\" … 충남신보 '대통령 표창' 쾌거",
+      "snippet": "고금리와 경기침체, 소비 위축 등 복합적인 경제위기 속에서 금융지원 사각지대를 메우고 지역 소상공인의... 지역경제 기여도가 국가 차원에서 평가받았다는 점에서 의미가 크다. 충남신보의 금융지원 실적은 숫자로도...",
+      "domain": "tournews21.com",
+      "source": "tournews21.com",
+      "link": "https://www.tournews21.com/news/articleView.html?idxno=151214"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T02:56:00+09:00",
+      "title": "\"공공기관 이전, 충남 남부권도 살려야\"…이용우 부여군수 정면 요구",
+      "snippet": "부여의 세계유산과 한국전통문화대학교를 활용한 교육·연수기관 유치가 현실화할 경우, 인구감소와 지역경제 침체에 직면한 충남 남부권에 새로운 성장 기반이 될 수 있을 것으로 기대된다.",
+      "domain": "tournews21.com",
+      "source": "tournews21.com",
+      "link": "https://www.tournews21.com/news/articleView.html?idxno=151212"
+    },
+    {
+      "category": "bitcoin",
+      "pubDate": "2026-12-28T02:54:00+09:00",
+      "title": "2027년 암호화폐 전망…AI 규제 강화와 이더리움의 제한적 상승",
+      "snippet": "이더리움은 보안 수요에 힘입어 비트코인 대비 소폭 상승하는 데 그칠 것으로 예상됐다. 12월 25일(현지시간) 뱅크리스의 2027년 전망 방송에서 데이비드 호프먼 뱅크리스 진행자는 정부가 개방형 AI 모델에 대한 규제를...",
+      "domain": "tokenpost.kr",
+      "source": "토큰포스트",
+      "link": "https://www.tokenpost.kr/news/cryptocurrency/460978"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T02:42:00+09:00",
+      "title": "따뜻한 연말연시 ‘나눔의 기쁨’",
+      "snippet": "비네스 라구이트 교장은 “우리 학교에는 다양한 경제적 배경을 가진 학생들이 있지만, 이 행사는 모두를... 협력해 경제적 형편에 상관없이 전교생에게 장난감을 선물했다. 이 세 학교에서 총 1,300명이 넘는 학생들이...",
+      "domain": "koreatimes.com",
+      "source": "koreatimes.com",
+      "link": "https://www.koreatimes.com/article/11636941?utm_source=naver"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T02:38:00+09:00",
+      "title": "중국, 대미 무역장벽 조사 2건 완료…\"결론은 적절한 시점에 공개\"",
+      "snippet": "앞서 올해 3월 미국 통상대표부(USTR)가 제조업 과잉설비를 문제 삼아 중국을 포함한 16개 경제권을 겨냥해 301조 조사에 착수했고, 강제노동 물품 수입 차단 미흡을 이유로 중국을 포함한 60개 경제권에 대해서도 또 다른...",
+      "domain": "jemin.com",
+      "source": "jemin.com",
+      "link": "https://www.jemin.com/news/articleView.html?idxno=855614"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T02:28:00+09:00",
+      "title": "월급제 직원에게도 초과근무수당을 지급해야 하는가?",
+      "snippet": "따라서 고용주들은 연방 노동법과 해당 주의 노동법에 따라 직원들의 직무 내용과 급여 지급 체계를 정기적으로 점검함으로써 불필요한 법적 분쟁과 경제적 손실을 예방하는 것이 바람직하다. 문의 (703)941-7395",
+      "domain": "koreatimes.com",
+      "source": "koreatimes.com",
+      "link": "https://www.koreatimes.com/article/11636936?utm_source=naver"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T02:28:00+09:00",
+      "title": "제프 안 여행 에세이 8",
+      "snippet": "시대의 변화에 따라 동맹의 역할은 조정될 수 있지만, 그 근간이 일시적인 정치적 편의나 경제적 이해득실에 따라 흔들려서는 안 된다. 동맹은 비가 내릴 때만 펼쳐 들었다가 햇살이 비치면 접어 버리는 우산이 아니다....",
+      "domain": "koreatimes.com",
+      "source": "koreatimes.com",
+      "link": "https://www.koreatimes.com/article/11636933?utm_source=naver"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T02:26:00+09:00",
+      "title": "'아이언 맨' 임성재 \"롤러코스터 같았던 시즌, 그래도 내년에 100%로 나설...",
+      "snippet": "최근 한국경제신문과 만난 임성재는 \"골프 인생을 길게 봤을 때 얻은 것도 많았던 한 해\"라며 \"내년에는 더 묵직하고 단단하게 저의 100%를 보여드리겠다\"고 밝혔다. 임성재는 한국 남자골프를 대표하는 간판스타다....",
+      "domain": "hankyung.com",
+      "source": "한국경제",
+      "link": "https://m.sports.naver.com/golf/article/015/0005370246"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T02:26:00+09:00",
+      "title": "'스페이스X 2주' 기부에 '트럼프 계좌' 하루새 100만개 추가개설",
+      "snippet": "26일(현지시간) 연합뉴스는 미 경제 매체 포브스 보도를 인용, 재무부는 활성 '트럼프 계좌' 수가 22일 하루 만에 100만개 늘어났다고 밝혔다. 트럼프 계좌는 미국 시민권이 있는 아동과 청소년이 장기 저축 및 투자를 할...",
+      "domain": "tfmedia.co.kr",
+      "source": "tfmedia.co.kr",
+      "link": "https://www.tfmedia.co.kr/news/article.html?no=210136"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-28T02:21:00+09:00",
+      "title": "프랑스 래퍼 공연 앞두고 카메룬서 압사 사고…21명 사망",
+      "snippet": "이번 사고는 티아콜라의 아프리카 투어에서 발생한 두 번째 대형 안전사고다. 앞서 지난주 코트디부아르 아비장에서 열린 공연도 주최 측이 '중단'이라고 표현한 사태로 차질을 빚었다. 당시 주최 측은 소셜미디어를...",
+      "domain": "newsis.com",
+      "source": "뉴시스",
+      "link": "https://n.news.naver.com/mnews/article/003/0014408649?sid=104"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T02:20:00+09:00",
+      "title": "대만 해상풍력 2035년 4배 확대…가스 80% 급증·원전 재가동 변수",
+      "snippet": "이후 올해 9월 원자력안전위원회가 재가동 계획을 승인했고, 11월 28일에는 탈원전 정책을 폐지하고 경제 발전을 위한 원자력 에너지를 지지하는 국민투표 안건이 통과됐다. 글로벌데이터는 기본 시나리오에서 대만...",
+      "domain": "g-enews.com",
+      "source": "g-enews.com",
+      "link": "https://www.g-enews.com/view.php?ud=2026122721572040248c1ed9d56c_1"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T02:12:00+09:00",
+      "title": "정부, 2조원 규모 중기퇴직연기금 모태펀드 벤처투자 허용 추진",
+      "snippet": "현행 시행령은 예금·증권·부동산·사회기반시설 위주로 투자 범위를 두고 있어 벤처투자조합 참여를... 현행 해당 법 시행령은 기금의 투자처로 예금과 증권, 부동산, 사회기반시설 등을 열거하고 있으나...",
+      "domain": "tfmedia.co.kr",
+      "source": "tfmedia.co.kr",
+      "link": "https://www.tfmedia.co.kr/news/article.html?no=210135"
+    },
+    {
+      "category": "bitcoin",
+      "pubDate": "2026-12-28T02:10:00+09:00",
+      "title": "비트코인 4% 담았더니 주식 및 채권 포트폴리오 수익률 5.4% 상승",
+      "snippet": "시장 신규 자금 유입 속도는 여전히 더디지만, 거래 수요는 비트코인과 알트코인(중소형 가상화폐)을 넘어 주식과 금 등 전통자산으로 넓어지는 모습이다. 가상화폐 시장 유동성 위축과 거래 대상 다변화가 동시에...",
+      "domain": "khgames.co.kr",
+      "source": "khgames.co.kr",
+      "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311730"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T02:09:00+09:00",
+      "title": "카리브공동체, 美-쿠바 긴장 고조에 \"대화 중재할 준비됐다\"",
+      "snippet": "이어 “긴장을 완화하고 군사적 충돌을 방지하며 인도주의적 상황을 개선하고 쿠바의 점진적인 경제·사회·정치적 정상화에 유리한 여건을 조성하기 위한 건설적인 외교적 절차를 촉진하는 것이 목표”라고 덧붙였다....",
+      "domain": "news1.kr",
+      "source": "뉴스1",
+      "link": "https://n.news.naver.com/mnews/article/421/0009366835?sid=104"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-28T02:08:00+09:00",
+      "title": "경기도, 대설주의보 9개 지역에 비상 1단계 가동…제설·교통 대응 강화",
+      "snippet": "도민 불편과 안전사고를 막기 위해 취약시간대 비상근무를 선제적으로 실시하라는 주문이다. 하 부지사는 시·도 및 시·군 경계부, 고속국도·국도 진입부에서 기관들이 협력하고, 도로관리기관별로 제설제를 미리...",
+      "domain": "gukjenews.com",
+      "source": "gukjenews.com",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793869"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-28T02:06:00+09:00",
+      "title": "공무원연금공단, 노사 공동 안전보건경영방침 선포…안전경영 강화",
+      "snippet": "김 이사장은 국민과 종사자의 생명을 지키기 위한 안전사고 예방을 공단의 기본 책무로 제시하고, 현장에서 빈틈없는 안전관리가 이뤄져야 한다고 강조했다. 공단은 그동안 안전문화 대상 수상과 정부 안전평가 최고등급...",
+      "domain": "thefirstmedia.net",
+      "source": "thefirstmedia.net",
+      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217417"
+    },
+    {
+      "category": "bitcoin",
+      "pubDate": "2026-12-28T02:02:00+09:00",
+      "title": "코인베이스, 성탄절 해킹으로 8,600만 달러 피해",
+      "snippet": "가상화폐 업계에 따르면 약 8,140만 달러(약 1,174억원) 상당의 '유에스달러코인(USDC)'과 500만 달러(약 72억원) 상당의 '코인베이스 래핑 비트코인(cbBTC)'이 해킹당했다. 전체 피해 규모는 약 8640만 달러(약 1,246억원)로...",
+      "domain": "khgames.co.kr",
+      "source": "khgames.co.kr",
+      "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311729"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T02:00:00+09:00",
+      "title": "\"매년 똑같은 떡국에 질렸다고요?\"…새해 이색 레시피 6선",
+      "snippet": "떡은 굽고 닭은 간장에 졸이고…농촌진흥청이 소개한 별미 떡국 아주경제=이동건 기자 ldg920210@ajunews.com 2027년 정미년(丁未年) 새해가 다가오고 있다. 매년 소고기나 사골 육수에 가래떡을 넣어 떡국을 끓였다면 이번에는...",
+      "domain": "ajunews.com",
+      "source": "ajunews.com",
+      "link": "https://www.ajunews.com/view/20261227151453977"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T02:00:00+09:00",
+      "title": "튀르키예 산골마을 휘파람 언어가 계곡 너머 말을 잇는다",
+      "snippet": "등재 자료는 휴대전화 등 통신기술의 확산과 사회·경제적 변화가 전승자와 사용 지역의 감소에 영향을 미쳤고, 젊은 세대의 관심도 낮아졌다고 짚었다. 같은 자료는 당시 부모와 자녀 사이의 전승과 공식·비공식 교육이...",
+      "domain": "vegannews.co.kr",
+      "source": "vegannews.co.kr",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=431806"
+    },
+    {
+      "category": "bitcoin",
+      "pubDate": "2026-12-28T02:00:00+09:00",
+      "title": "2027년 AI 규제 강화 전망…암호화폐와 공개형 AI 결합 주목",
+      "snippet": "이더리움의 비트코인 대비 가격은 2027년 한 해 소폭 오를 것으로 전망했다. 호프먼은 이더리움이 변화하는 보안 환경에 적합하고 일부 기관의 이용이 늘어날 가능성이 있지만, 그 규모가 예상 밖으로 커지거나 비트코인...",
+      "domain": "tokenpost.kr",
+      "source": "토큰포스트",
+      "link": "https://www.tokenpost.kr/news/cryptocurrency/460970"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:46:00+09:00",
+      "title": "카리브 지역 공동체 \"미국·쿠바 동의하면 중재하겠다\"",
+      "snippet": "점진적인 경제·사회·정치적 정상화에 도움이 되는 여건을 조성하고자 한다\"고 밝혔습니다. 이번 성명에는... 1973년 창설된 카리브해 지역 공동체는 인접 국가들의 경제협력과 외교적 공동 대응을 위해 만든 협력기구로...",
+      "domain": "ytn.co.kr",
+      "source": "YTN",
+      "link": "https://n.news.naver.com/mnews/article/052/0002452583?sid=104"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:46:00+09:00",
+      "title": "트럼프 행정부, 쿠바 공격 가능성 저울질...미 의회 여야 반대 확산",
+      "snippet": "쿠바에 대한 석유 공급 차단과 경제 제재로 쿠바의 경제난과 인도주의적 위기가 심화한 가운데, 최근에는 군사적 압박도 강화하는 양상입니다. 미 국방부는 이달 들어 쿠바 관타나모만 미 해군 기지에서 군사훈련을 하기...",
+      "domain": "ytn.co.kr",
+      "source": "YTN",
+      "link": "https://n.news.naver.com/mnews/article/052/0002452584?sid=104"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:44:00+09:00",
+      "title": "트럼프, 미주 방패 만찬 '깜짝' 소집...정상 3명만 참석",
+      "snippet": "아르헨티나의 경제 매체인 암비토는 트럼프 대통령이 오는 29일 미국 플로리다 주 팜비치의 마러라고에서 만찬을 하자며 미주의 방패에 참여하는 14개국 정상을 초청했다고 전했습니다. 참석을 확정한 정상은 호세 라울...",
+      "domain": "ytn.co.kr",
+      "source": "YTN",
+      "link": "https://n.news.naver.com/mnews/article/052/0002452581?sid=104"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T01:42:00+09:00",
+      "title": "서울 아파트값 상승률 올해 최저…강남·한강벨트 하락",
+      "snippet": "부동산, 아파트 단지 모습 (사진=국제뉴스 DB) 12월 서울 아파트의 평균 매매가격과 평균 전세가격이... 이 같은 수치는 KB국민은행 KB부동산이 27일 내놓은 12월 전국 주택가격 동향에 담겼다. 지난 14일을...",
+      "domain": "gukjenews.com",
+      "source": "gukjenews.com",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793853"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:41:00+09:00",
+      "title": "무주군, 정부 지원금 운용 '모범'…내년도 지역상품권 할인율 15%로 상향",
+      "snippet": "이어 “앞으로도 군민이 체감할 수 있는 민생경제 정책을 더 적극적으로 발굴·추진해 지역경제에 활력을 불어넣겠다”라는 뜻도 덧붙였다. 한편, 무주군은 행정안전부가 실시한 ‘2026년 지역사랑상품권 발행·운영...",
+      "domain": "pressian.com",
+      "source": "pressian.com",
+      "link": "https://n.news.naver.com/mnews/article/002/0002472210?sid=102"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:37:00+09:00",
+      "title": "군산~서울 1시간 12분 시대 '성큼'…전북 잇는 서해안 고속철도 시대 열...",
+      "snippet": "신설해 적은 비용으로 고속철도 이용 편의를 높이는 사업\"이라며 \"서해안권 주민들의 이동시간을 단축하고 지역 간 교류를 활성화해 지역경제에도 활력을 불어넣을 수 있도록 사업을 차질 없이 추진하겠다\"고 밝혔다.",
+      "domain": "pressian.com",
+      "source": "pressian.com",
+      "link": "https://n.news.naver.com/mnews/article/002/0002472209?sid=102"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:36:00+09:00",
+      "title": "[패트롤] 고양시-구리시-남양주시-연천군-의정부시",
+      "snippet": "고양=에너지경제신문 강근주기자 고양특례시가 지역 무형유산을 안정적으로 보존하고 다음 세대로... 구리=에너지경제신문 강근주기자 신동화 구리시장이 지난 23일 딸기원1지구 재개발 사업현장과 딸기원복합회관을...",
+      "domain": "ekn.kr",
+      "source": "ekn.kr",
+      "link": "https://www.ekn.kr/web/view.php?key=20261228020128506"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:36:00+09:00",
+      "title": "수도권 공공기관 이전에 서해안 KTX까지…충남 서해안 '대도약'",
+      "snippet": "무려 1시간 20분가량 이동시간이 줄어드는 것으로, 충남 서해안권이 사실상 수도권 생활·경제권으로... 교통과 공공기관, 산업 기반이 함께 확충될 경우 내포신도시는 단순한 행정도시를 넘어 서해안권의 행정·경제...",
+      "domain": "tournews21.com",
+      "source": "tournews21.com",
+      "link": "https://www.tournews21.com/news/articleView.html?idxno=151209"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:34:00+09:00",
+      "title": "[르포] 제주를 떠나서야 다시 보인 바다…청년들이 발견한 '제주의 내일...",
+      "snippet": "[사진=문서현 기자] 신 씨는 \"단순히 자원이 많다고 해서 그것이 곧바로 지역경제의 발전으로 연결되는 것은... 지역경제와도 밀접하게 연결돼 있다\"며 \"다시 한번 제주 바다에 대해 생각해봐야 한다\"고 말했다. 그러면서...",
+      "domain": "gukjenews.com",
+      "source": "gukjenews.com",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791607"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:34:00+09:00",
+      "title": "마사회 유치 위해 뛰었던 제주…최종 결정 정치적 변수 작용했나",
+      "snippet": "경제부총리에게 전달했으며, 이어 3일에는 대통령 직속 지방시대위원장을 만나 한국마사회 제주 이전의 당위성과 필요성을 설명했다.[사진=제주도] 지난 12월 1일에는 도민 10만2911명의 염원이 담긴 서명부를 경제부총리에...",
+      "domain": "gukjenews.com",
+      "source": "gukjenews.com",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793850"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:29:00+09:00",
+      "title": "\"경제난 내몰린 아르헨티나 청년들, 우크라이나 전쟁터로\"",
+      "snippet": "경제난과 취업난에 내몰린 아르헨티나 청년들이 높은 보수를 미끼로 러시아·우크라이나 전쟁에 모집되고... 클라린은 경제적 어려움에 처한 청년들에게 해외 군 복무가 더 나은 소득을 얻을 기회로 제시되고 있지만...",
+      "domain": "ytn.co.kr",
+      "source": "YTN",
+      "link": "https://n.news.naver.com/mnews/article/052/0002452579?sid=104"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:28:00+09:00",
+      "title": "위라이드, 서울전차 연락처·주소 등 개인정보 유출 우려",
+      "snippet": "| 내외경제TV=정동진 기자 | 서울 도심 체험 투어 서울전차를 운영하는 위라이드의 회원 이름과 연락처, 암호화된 비밀번호, 주소·예약 정보 등의 개인정보 유출 가능성이 제기됐다. 28일 위라이드에 따르면 지난 4일...",
+      "domain": "nbntv.co.kr",
+      "source": "nbntv.co.kr",
+      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029764"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:26:00+09:00",
+      "title": "OKX 스타 쉬, CARF 첫 정보 교환 2027년 예상…아시아 이용자 과잉 해석...",
+      "snippet": "부탄 역시 CARF 이행에 착수하지 않았다고 했다.첫 CARF 정보 교환 시기로 제시된 2027년은 경제협력개발기구 일정에 따른 것이다. 쉬 CEO는 이 시점이 가장 이른 시기라는 취지로 말했다. CARF는 OECD 지침 아래 세무...",
+      "domain": "wikitree.co.kr",
+      "source": "wikitree.co.kr",
+      "link": "https://www.wikitree.co.kr/articles/1186797"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:26:00+09:00",
+      "title": "블루칩스, 기프트코인 1년 넘게 3차례 뚫려···거래내역·매장 비밀키...",
+      "snippet": "| 내외경제TV=정동진 기자 | 카페·식당 대상 선결제 키오스크·기프트카드 서비스 '기프트코인'과 구내식당·함바식당용 식수관리·정산 서비스 '식수장부'로 알려진 블루칩스도 개인정보가 유출된 사실이 확인됐다. 28일...",
+      "domain": "nbntv.co.kr",
+      "source": "nbntv.co.kr",
+      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029763"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:24:00+09:00",
+      "title": "소품 렌탈사 '더프롭' 유출, 담당자 연락처·작품명·주소 포함",
+      "snippet": "| 내외경제TV=정동진 기자 | 영화·드라마·전시·광고(CF)용 소품 렌탈 회사 더프롭의 렌탈 관리 시스템에서 대여 고객 담당자의 성명과 전화번호, 업체·작품명, 주소, 대여 내역 등 개인정보가 외부로 전송된 사실이...",
+      "domain": "nbntv.co.kr",
+      "source": "nbntv.co.kr",
+      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029762"
+    },
+    {
+      "category": "bitcoin",
+      "pubDate": "2026-12-28T01:24:00+09:00",
+      "title": "비트코인 선물시장, 순매수 전환에도 미결제약정은 감소",
+      "snippet": "비트코인 선물시장에서 비상업적 거래자의 순매수 포지션이 확대됐으나, 투자 주체별 매매 방향은 엇갈리고 있다. 비상업적 거래자는 미국 상품선물거래위원회의 거래자 포지션 보고서(Legacy COT) 분류에서 상업적...",
+      "domain": "khgames.co.kr",
+      "source": "khgames.co.kr",
+      "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311727"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T01:19:00+09:00",
+      "title": "李대통령 \"집값 경착륙해도 개입 안 한다…강남불패 신화 딛고 투기 청...",
+      "snippet": "이 대통령은 27일 자신의 엑스(X·옛 트위터)에 '망국적 부동산 투기 공화국은 반드시 바로잡아야 하고 또... 이 대통령은 \"나라를 망치고 서민들의 내 집 마련 꿈을 해치는 부동산 투기는 청산돼야 한다\"며 \"국민들께서 그럴...",
+      "domain": "weekly.chosun.com",
+      "source": "weekly.chosun.com",
+      "link": "https://n.news.naver.com/mnews/article/053/0000064202?sid=100"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:18:00+09:00",
+      "title": "엇박자 부동산 시장… 상반기 변곡 시그널",
+      "snippet": "지역과 거래 유형에 따른 혼조세 가운데, 경제성장률 전망 상향과 기준금리 인상이라는 상반된 요인까지 공존해 시장의 방향성을 예단하기는 이른 시점이다. 그렇다면 내년 부동산 시장을 결정할 주요 요인은 무엇이...",
+      "domain": "kmib.co.kr",
+      "source": "국민일보",
+      "link": "https://n.news.naver.com/mnews/article/005/0001893719?sid=101"
+    },
+    {
+      "category": "bitcoin",
+      "pubDate": "2026-12-28T01:18:00+09:00",
+      "title": "비트코인(BTC) '산타랠리' 평균 6.4%의 착시…11년 중앙값 0.2%, 호가창도...",
+      "snippet": "기사 이해를 위해 ai로 제작된 이미지 비트코인(BTC)이 성탄절에 5만 달러선을 넘어선 가운데 연말 '산타랠리' 기대와 얇아진 호가창이 함께 주목된다. 코인데스크가 최근 11년 크리스마스 기간 수익률을...",
+      "domain": "jemin.com",
+      "source": "jemin.com",
+      "link": "https://www.jemin.com/news/articleView.html?idxno=855611"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:15:00+09:00",
+      "title": "부평구중소기업협의회, 송년회에서 '이웃돕기' 성금 1430만원 기탁",
+      "snippet": "2007년 출범한 협의회는 120여개 회원사를 둔 지역 경제단체로, 회원사 간 정보 교류와 협력을 통해 중소기업 경쟁력 강화와 지역경제 활성화를 뒷받침하고 있다. 부평구는 내년에도 기업 현장 의견을 수렴하고 자금...",
+      "domain": "etnews.com",
+      "source": "etnews.com",
+      "link": "https://n.news.naver.com/mnews/article/030/0003501125?sid=102"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:14:00+09:00",
+      "title": "미국, 쿠바 군사개입 가능성 저울질…의회서 초당적 반대 확산",
+      "snippet": "대쿠바 석유 공급 차단과 경제 제재로 쿠바의 경제난과 인도주의적 위기가 심화한 가운데, 최근에는 군사적 압박도 강화하는 양상입니다. 미 국방부는 이달 들어 쿠바 관타나모만 미 해군기지에서 군사훈련을 하기 위해...",
+      "domain": "kbs.co.kr",
+      "source": "KBS",
+      "link": "https://n.news.naver.com/mnews/article/056/0012320992?sid=104"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:12:00+09:00",
+      "title": "“‘국가계획 3관왕’ 디딤돌 삼아 바이오·헬스 미래 산업 육성”",
+      "snippet": "민생경제 회복에 주력했다”고 말했다. 이어 “앞으로는 확보된 국가계획과 예산을 토대로 예비타당성조사... 민생경제 회복에도 힘써 골목형 상점가 확대 지정, 화순사랑상품권 활성화, 지역 축제와 전통시장 연계 등을...",
+      "domain": "kmib.co.kr",
+      "source": "국민일보",
+      "link": "https://n.news.naver.com/mnews/article/005/0001893716?sid=102"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:11:00+09:00",
+      "title": "트럼프의 갑작스러운 '미주 방패' 만찬 소집…정상 3명만 참석",
+      "snippet": "26일(현지시간) 아르헨티나 경제매체 암비토에 따르면 트럼프 대통령은 오는 29일 개인 사저인 미 플로리다주 팜비치의 마러라고에서 만찬을 하자며 미주의 방패에 참여하는 14개국 정상을 초청했다. 참석을 확정한...",
+      "domain": "yna.co.kr",
+      "source": "연합뉴스",
+      "link": "https://n.news.naver.com/mnews/article/001/0016522246?sid=104"
+    },
+    {
+      "category": "bitcoin",
+      "pubDate": "2026-12-28T01:10:00+09:00",
+      "title": "리플, 연방 신탁은행 인가 받았지만 XRP는 0.803달러…1달러 되찾지 못했...",
+      "snippet": "같은 달 비트코인은 23.18% 하락했다. XRP가 일봉 종가 기준으로 1달러 위에 마지막으로 머문 날은 11월 13일이다. 크립토브리핑은 11월 14일 저점을 약 0.914달러로 전하며 이후 1달러선을 회복하지 못했다고 적었다....",
+      "domain": "wikitree.co.kr",
+      "source": "wikitree.co.kr",
+      "link": "https://www.wikitree.co.kr/articles/1186796"
+    },
+    {
+      "category": "bitcoin",
+      "pubDate": "2026-12-28T01:06:00+09:00",
+      "title": "AI 암호 위협에 커진 우려…코인베이스 \"비트코인 지갑 1월까지 보호\"",
+      "snippet": "AI 발전으로 비트코인 암호 체계가 예상보다 빨리 위협받을 수 있지만, 아직 암호가 뚫린 사례는 없으며 대응을 서둘러야 한다는 진단이 나왔다. 12월 27일(현지시간) 더 울프 오브 올 스트리츠 인터뷰에서 존 다고스티노...",
+      "domain": "tokenpost.kr",
+      "source": "토큰포스트",
+      "link": "https://www.tokenpost.kr/news/cryptocurrency/460967"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:02:00+09:00",
+      "title": "\"샴푸 아깝다고 물 채워 넣으셨나요?\"…화학자의 경고",
+      "snippet": "보존제 희석으로 미생물 오염 위험 증가…비누 받침대·물때 관리도 중요 아주경제=이동건 기자 ldg920210@ajunews.com 펌프를 아무리 눌러도 샴푸가 나오지 않을 때가 있다. 용기 안쪽에 남은 샴푸가 아까워 물을 넣고 흔들어...",
+      "domain": "ajunews.com",
+      "source": "ajunews.com",
+      "link": "https://www.ajunews.com/view/20261227143250836"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:00:00+09:00",
+      "title": "美, 쿠바 군사개입 가능성 저울질…의회서 초당적 반대 확산",
+      "snippet": "대쿠바 석유 공급 차단과 경제 제재로 쿠바의 경제난과 인도주의적 위기가 심화한 가운데, 최근에는 군사적 압박도 강화하는 양상이다. 미 국방부는 이달 들어 쿠바 관타나모만 미 해군기지에서 군사훈련을 하기 위해...",
+      "domain": "yna.co.kr",
+      "source": "연합뉴스",
+      "link": "https://n.news.naver.com/mnews/article/001/0016522245?sid=104"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T01:00:00+09:00",
+      "title": "나주시, 잦은 비·일조량 부족 피해농가 복구 지원",
+      "snippet": "시는 생육 상태와 품질 개선 효과, 경제성을 두루 분석해 앞으로 시설 개선과 기술 보급 확대 방안을 내놓을 계획이다. 윤병태 나주시장은 \"정성껏 농사지은 농작물이 잦은 비와 일조량 부족으로 피해를 보고 농업인들이...",
+      "domain": "jnilbo.com",
+      "source": "jnilbo.com",
+      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000097625"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T00:56:00+09:00",
+      "title": "[르포] 선착순인 옆 단지보다 고분양가…'영종 자이르네' 청약 먹구름",
+      "snippet": "자료 : 인천경제자유구역청 / 청약홈 [그래픽 = 스트레이트뉴스 AI분양센터] ◇ '신일'은 1500만원이면 입주까지…'자이르네' 계약금은 5% 초기 자금에서도 차이가 난다. '자이르네'의 계약금 5%는 84㎡ 평균으로 약...",
+      "domain": "straightnews.co.kr",
+      "source": "straightnews.co.kr",
+      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318622"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T00:48:00+09:00",
+      "title": "화성시, 일자리로 여는 '희망내일' 취업 취약계층 155명 모집",
+      "snippet": "28일 화성시에 따르면 저소득층과 취업 취약계층의 생활 안정과 경제적 자립을 돕기 위해 내년 1월8일까지... 유정현 시 노사협력과장은 “희망내일사업이 취업에 어려움을 겪는 시민들의 생계 부담을 덜고 경제적...",
+      "domain": "etnews.com",
+      "source": "etnews.com",
+      "link": "https://n.news.naver.com/mnews/article/030/0003501122?sid=102"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:44:00+09:00",
+      "title": "대통령의 선택적 침묵… 주말 12건 폭풍 X글에 ‘학생 시위’는 없었다",
+      "snippet": "이 대통령은 27일에도 원잠, 부동산 등에 대한 글을 올렸다. 하지만 이 대통령은 주말 내내 조희대 대법원장... 공공기관 지방 이전, 부동산 정책 등 반발이 있는 정책도 고수하겠다는 뜻으로 해석됐다. 신율 명지대 교수는...",
+      "domain": "chosun.com",
+      "source": "조선일보",
+      "link": "https://n.news.naver.com/mnews/article/023/0004017838?sid=100"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T00:43:00+09:00",
+      "title": "[로컬이슈] 공공기관 배제·상급종합병원 탈락…연말 악재 강릉 강타",
+      "snippet": "도내 빅3 도시이자 영동권 수부도시라는 자긍심에 심한 상처를 입은 것은 물론 양질의 일자리 부족 등으로 인한 인구 감소, 지역경제 침체 등으로 지역소멸 위기에 직면해 있는 상황에서 시민들의 박탈감과 반발은 더욱...",
+      "domain": "kwnews.co.kr",
+      "source": "kwnews.co.kr",
+      "link": "https://n.news.naver.com/mnews/article/087/0001240832?sid=102"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T00:43:00+09:00",
+      "title": "강원 지역사랑상품권 내년 1조3,726억원 발행⋯30.2% 확대",
+      "snippet": "도와 시·군의 민생경제 정책 추진 성과도 잇따라 인정받았다. 행정안전부의 지역사랑상품권 발행·운영... 김문기 도 경제국장은 “앞으로도 지역사랑상품권의 안정적인 발행과 건전한 유통환경 조성을 통해...",
+      "domain": "kwnews.co.kr",
+      "source": "kwnews.co.kr",
+      "link": "https://n.news.naver.com/mnews/article/087/0001240833?sid=101"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T00:43:00+09:00",
+      "title": "정권까지 바꾼 세르비아 대학생들… ‘비폭력·無리더’ 끝까지 지켜",
+      "snippet": "이렇게 수개월에 걸쳐 교수·의사·경제학자·엔지니어·작가·농민 등 250명을 추려 정당이 아닌 시민 집단 명의로 추천했다. 총선 후보 1순위이자 차기 총리로 거론됐던 블라단 조키치 베오그라드대 총장마저 검증을...",
+      "domain": "chosun.com",
+      "source": "조선일보",
+      "link": "https://n.news.naver.com/mnews/article/023/0004017836?sid=104"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T00:43:00+09:00",
+      "title": "집 계약엔 AI, 교통비는 환급…경기도, '2027년 생활정책' 개편",
+      "snippet": "28일 경기도에 따르면 내년부터 복지·보건, 산업·경제, 환경·교통, 일반행정 등 7대 분야의 주요... 산업·경제 분야에서는 도 인증기업의 투자유치와 판로 개척을 돕는 '경기비즈 파트너스'를 추진한다. 내년...",
+      "domain": "etnews.com",
+      "source": "etnews.com",
+      "link": "https://n.news.naver.com/mnews/article/030/0003501121?sid=102"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T00:42:00+09:00",
+      "title": "봉투 들고 눈도장… 조문객 10명 중 6명은 “의무감에 빈소 찾아”",
+      "snippet": "형식에 치중하는 조문에는 시간적·경제적 부담이 뒤따른다. 본지 설문에서 장례식 참석 경험자들은 조문 때 불편한 점(복수 응답)으로 먼 거리와 이동 시간(53.4%)을 가장 많이 꼽았다. 이어 조의금 부담(44.8%), 고인...",
+      "domain": "chosun.com",
+      "source": "조선일보",
+      "link": "https://n.news.naver.com/mnews/article/023/0004017833?sid=102"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T00:42:00+09:00",
+      "title": "왈츠 주유엔 美 대사 \"쿠바 정권 흔들려\"…군사·경제적 압박",
+      "snippet": "도널드 트럼프 미국 행정부가 쿠바 공산 정권에 대한 군사·경제적 압박 수위를 높이고 있다. 미국 고위... 미국은 카리브해 주변국과의 공조를 통해 쿠바에 대한 경제적 압박도 강화하고 있다. 도미니카공화국 정부는 이날...",
+      "domain": "view.asiae.co.kr",
+      "source": "아시아경제",
+      "link": "https://n.news.naver.com/mnews/article/277/0005861253?sid=101"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T00:42:00+09:00",
+      "title": "美협상 불투명한데 李 “원잠 건조 절차 시작”… 中은 견제",
+      "snippet": "잔더빈 상하이대외경제무역대 교수는 “만약 이 잠수함들이 궁극적으로 미국의 아시아·태평양 지역 군사 배치에 포함된다면, 그 운용은 중국과 러시아의 우려를 초래할 것”이라고 했다. 중국과 러시아는 핵무기 탑재가...",
+      "domain": "chosun.com",
+      "source": "조선일보",
+      "link": "https://n.news.naver.com/mnews/article/023/0004017830?sid=100"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T00:42:00+09:00",
+      "title": "“동료·거래처 챙기다보면 한달 조의금만 수십만원”",
+      "snippet": "고인을 추모하고 유족의 경제적 부담을 덜기 위해 내는 조의금이 많은 이들에게 적잖은 부담이 되고 있다.... 과거엔 장례 비용을 이웃과 친지들이 십시일반 보태 유족의 경제적 부담을 덜어주자는 것이 조의금의...",
+      "domain": "chosun.com",
+      "source": "조선일보",
+      "link": "https://n.news.naver.com/mnews/article/023/0004017829?sid=102"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T00:40:00+09:00",
+      "title": "쌀 받으려다 수십명 압사… 나이지리아, 2년 만에 또 ‘성탄절 비극’",
+      "snippet": "경제난에 구호품 배급행사 몰려 2년 전 성탄절에도 70여명 숨져 2023년 이후 180명 넘게 ‘참변’ 3줄 요약 ㆍ성탄절 구호품 받으려다 연이틀 압사… 40명 사망 ㆍ2023년 이후 배급 행사 도중 압사 180명 넘어 ㆍ경제 개혁...",
+      "domain": "chosun.com",
+      "source": "조선일보",
+      "link": "https://n.news.naver.com/mnews/article/023/0004017815?sid=104"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T00:40:00+09:00",
+      "title": "OKX, 수작업 코딩 99%를 AI로 대체…“코드 빨리 쓰는 건 첫걸음일 뿐”",
+      "snippet": "그는 2027년부터 소스코드를 작성하는 일 자체의 경제적 가치가 계속 떨어져 결국 0에 가까워질 것으로 내다봤다. 크립토뉴스와 오데일리, 토큰포스트 등이 이 발언을 전했다.“코드를 빨리 쓰는 건 첫걸음일 뿐”…99...",
+      "domain": "wikitree.co.kr",
+      "source": "wikitree.co.kr",
+      "link": "https://www.wikitree.co.kr/articles/1186791"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T00:38:00+09:00",
+      "title": "카카오 자회사 디케이테크인, 11월 이어 또 유출···비밀번호 포함",
+      "snippet": "| 내외경제TV=정동진 기자 | 카카오 IT 솔루션 개발 자회사 디케이테크인이 운영하는 스마트민원행정 서비스의 데모(시연용) 버전과 스마트마을방송 관리자 시스템에 외부의 불법적인 접근이 발생해 시연용 서비스...",
+      "domain": "nbntv.co.kr",
+      "source": "nbntv.co.kr",
+      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029760"
+    },
+    {
+      "category": "economy",
+      "pubDate": "2026-12-28T00:38:00+09:00",
+      "title": "한국수산회, 서버 점검 중 외부 침입 정황…28일간 유출 의심",
+      "snippet": "| 내외경제TV=정동진 기자 | 한국수산회가 운영하는 '수산식품 수출지원 플랫폼'에서 서버 점검 과정 중 외부 침입 정황이 확인돼 이용자의 성명과 휴대전화번호, 이메일 주소 등 3개 항목의 개인정보 유출 가능성이...",
+      "domain": "nbntv.co.kr",
+      "source": "nbntv.co.kr",
+      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029761"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:33:00+09:00",
+      "title": "고가 아파트 톱50, 47개월 만에 최대 하락",
+      "snippet": "27일 KB부동산 12월 전국주택가격동향(14일 기준)에 따르면, 이달 KB선도아파트50 지수는 전월보다 1.43... KB부동산은 매매가 약세 배경으로 지난 8월 세제 개편안을 꼽았다. 비거주 1주택자 보유세 부담이 커지고...",
+      "domain": "chosun.com",
+      "source": "조선일보",
+      "link": "https://n.news.naver.com/mnews/article/023/0004017787?sid=101"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:32:00+09:00",
+      "title": "내년 민간아파트 분양 예정 18만채… 올해 실적보다 3.5% 줄어",
+      "snippet": "27일 부동산114가 시공능력평가 상위 100개 건설사를 대상으로 조사한 결과 내년 전국 민간 아파트 분양 예정 물량은 18만6461채로 올해 실적(19만3277채)보다 3.5% 적었다. 다만 GS건설, 롯데건설 등 세부 분양 계획이...",
+      "domain": "donga.com",
+      "source": "동아일보",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772726?sid=101"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:32:00+09:00",
+      "title": "[경제계 인사]KB국민은행 外",
+      "snippet": "이윤석 ▽상무 △부동산·실물금융본부장 박준호 △연금2〃 정세화 △리스크관리〃 최한진 △GWS〃 김정환... 대우 △부동산금융디지털센터 신진희 성기완 이정현 이상표 한성일 ▽기업영업본부 기업지점장...",
+      "domain": "donga.com",
+      "source": "동아일보",
+      "link": "https://n.news.naver.com/mnews/article/020/0003772730?sid=101"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-28T00:32:00+09:00",
+      "title": "[미네르바의 눈] SMR 개발에 가장 앞선 중국... 그럼 우리의 대응은? (3)...",
+      "snippet": "아울러 주민에게 안전성 검증 결과와 사고 대응계획을 투명하게 공개하고 지역 일자리와 산업적 편익을 함께 제시해야 한다. ■ 제조 공급망을 글로벌 수출 생태계로 확장 클레이 셀(왼쪽) X-energy 사장과 김종두...",
+      "domain": "news2day.co.kr",
+      "source": "news2day.co.kr",
+      "link": "https://www.news2day.co.kr/article/20261227500031"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:24:00+09:00",
+      "title": "부동산 직거래 허위매물 과태료 최대 500만원…동·층수 표시 의무화",
+      "snippet": "한스경제DB | 서울=한스경제 김근현 기자 | 국토교통부가 27일 인터넷 부동산 직거래 광고에 반드시 적어야 할... 이번 제정안은 '부동산등의 직거래 관련 표시·광고 명시사항 세부기준'과 '부당한 부동산등 직거래에 관한...",
+      "domain": "hansbiz.co.kr",
+      "source": "hansbiz.co.kr",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898594"
+    },
+    {
+      "category": "bitcoin",
+      "pubDate": "2026-12-28T00:20:00+09:00",
+      "title": "러시아, 테더(USDT) 매도 부가세 22% 면제…9월 거래분까지 소급",
+      "snippet": "비트코인(BTC)과 이더리움(ETH)은 매도와 채굴에 부가세가 붙지 않지만, 발행사가 상환을 약속한 테더와 USD코인(USDC)은 이 정의에 들지 않았다. 지난 9월 1일 시행된 '디지털 통화 및 디지털 권리에 관한 법률'은 이런 토큰을...",
+      "domain": "jemin.com",
+      "source": "jemin.com",
+      "link": "https://www.jemin.com/news/articleView.html?idxno=855607"
+    },
+    {
+      "category": "bitcoin",
+      "pubDate": "2026-12-28T00:16:00+09:00",
+      "title": "방향은 적중, 숫자는 글쎄…12개 기관 2026년 가상자산 전망 성적표",
+      "snippet": "가장 크게 어긋난 것은 비트코인 가격이다. 비트와이즈(Bitwise), 그레이스케일(Grayscale), 21셰어스(21Shares), 프레스토(Presto)는 사상 최고가 경신을 점쳤지만 비트코인은 12월 23일 4만7200달러로 연초보다 약 46...",
+      "domain": "digitaltoday.co.kr",
+      "source": "digitaltoday.co.kr",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725526"
+    },
+    {
+      "category": "bitcoin",
+      "pubDate": "2026-12-28T00:14:00+09:00",
+      "title": "AI 암호 위협에 비트코인 대응 속도전…코인베이스 \"1월 19일 지갑 보호...",
+      "snippet": "AI의 발전으로 암호 체계에 대한 위협이 예상보다 빨리 현실화할 수 있어 비트코인 업계가 대응에 속도를 내야 한다는 진단이 나왔다. 코인베이스는 자사 비트코인 지갑의 양자 위협 대응을 내년 1월 19일까지 완료한다는...",
+      "domain": "tokenpost.kr",
+      "source": "토큰포스트",
+      "link": "https://www.tokenpost.kr/news/cryptocurrency/460949"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:10:00+09:00",
+      "title": "[공공기관 2차 이전, 효과는] 나주혁신도시서 만난 사람들",
+      "snippet": "한국부동산원에 따르면 올해 3분기 빛가람혁신도시의 집합상가 공실률은 36.5%로 전국 평균 11.4%의 세 배를 웃돈다. 광주에서는 아직 먼 이야기로 느끼는 시민도 있었다. 광주에 사는 취업준비생 B 씨는 발표를 보고...",
+      "domain": "gjdream.com",
+      "source": "gjdream.com",
+      "link": "http://www.gjdream.com/news/articleView.html?idxno=675421"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-28T00:07:00+09:00",
+      "title": "[창간기획 AI시대 강원 제조업의 생존법] 3. 신일정밀",
+      "snippet": "무거운 제품을 다루는 만큼 설비 이상은 제품 손상과 공정 중단, 안전사고로 번질 수 있다. 회사가 AI로 설비 고장 징후를 미리 찾아내는 '예지보전'에 나선 이유다. 신일정밀은 중소벤처기업부 지원사업에 선정돼 국비...",
+      "domain": "kado.net",
+      "source": "kado.net",
+      "link": "https://n.news.naver.com/mnews/article/654/0000219233?sid=102"
+    },
+    {
+      "category": "bitcoin",
+      "pubDate": "2026-12-28T00:06:00+09:00",
+      "title": "비트버니 퀴즈 12월 28일 정답은",
+      "snippet": "비트버니 오늘의 상식 퀴즈는 매일 오전 0시부터 하루동안 진행되는 퀴즈로 정답을 맞출 시 최대100C(코인)을 획득할 수 있다. 2026년 12월 28일 비트버니 퀴즈 문제는 '000란, 값이 오르면 실질소득이 줄어드는 효과 탓에...",
+      "domain": "namdonews.com",
+      "source": "namdonews.com",
+      "link": "https://www.namdonews.com/news/articleView.html?idxno=933257"
+    },
+    {
+      "category": "bitcoin",
+      "pubDate": "2026-12-28T00:06:00+09:00",
+      "title": "'다 같이 오르던' 시대 끝났다…수익 내는 토큰 12% 그쳐",
+      "snippet": "종목별로는 10월 12일 기준 비트코인(BTC)이 연초 대비 하락한 반면 VVV는 1265%, NEAR는 236%, HYPE는 218%, MORPHO는 111% 올랐다. 무기한 선물 거래소 하이퍼리퀴드(Hyperliquid)는 수익으로 자체 토큰을 되사들이고, 가상자산...",
+      "domain": "digitaltoday.co.kr",
+      "source": "digitaltoday.co.kr",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725521"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:04:00+09:00",
+      "title": "[경제 2026년 결산-부동산·건설]호조세 출발 부동산, 고금리에 매수·분...",
+      "snippet": "올해 울산 아파트 시장은 정부 부동산 규제와 기준금리 인상으로 인해 아파트값 상승률 둔화 및 거래량이 크게 줄었다. 사진은 울산 중구지역 아파트단지 모습. 김동수기자 dskim@ksilbo.co.kr 울산 부동산 시장은 올해...",
+      "domain": "ksilbo.co.kr",
+      "source": "ksilbo.co.kr",
+      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076204"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-28T00:04:00+09:00",
+      "title": "교복 입은 중·고교생도 \"대법원장 탄핵 기각\"",
+      "snippet": "경찰은 청소년 참가자가 다수인 점을 고려해 대화 경찰과 교통·기동대 3기 등 200여명을 배치하고 한파에 따른 안전사고 예방과 질서 유지에 나섰다. 영하의 날씨에 교복 위에 패딩을 껴입은 학생들은 \"대법원장 보복...",
+      "domain": "ksilbo.co.kr",
+      "source": "ksilbo.co.kr",
+      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076226"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-28T00:04:00+09:00",
+      "title": "3년전 13억 들인 미디어아트 장비는 창고서 낮잠인데...남구 장생포 야...",
+      "snippet": "고래문화마을에 새로운 체험시설인 '웨일즈카트'가 들어서면서 레일이 영상 스크린과 지나치게 인접해 안전사고 우려가 있는 데다, 시설물 유지관리에도 어려움이 생겼다는 게 남구의 설명이다. 남구는 스크린을...",
+      "domain": "ksilbo.co.kr",
+      "source": "ksilbo.co.kr",
+      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076212"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:02:00+09:00",
+      "title": "[사진] 부동산 상위 1% 기준선 34억",
+      "snippet": "27일 국가데이터처의 가계금융 복지조사에 따르면 지난해 부동산 자산 상위 1% 가구의 기준선은 시장가격 기준 34억원으로 나타났다. [뉴스1]",
+      "domain": "joongang.co.kr",
+      "source": "중앙일보",
+      "link": "https://n.news.naver.com/mnews/article/025/0003575472?sid=101"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:02:00+09:00",
+      "title": "대전 12평 사무실서 전국구로…계룡건설, ‘엘리프ʼ 승부수 [건설 브랜...",
+      "snippet": "2013년 부동산 프로젝트파이낸싱(PF) 사업 부실로 적자를 기록한 데 이어 이듬해에는 공공공사 발주량 감소와 수주 경쟁 심화로 어려움을 겪었다. 경영 세대교체가 이뤄진 것도 이 무렵이다. 2014년 이인구 창업주의...",
+      "domain": "fntimes.com",
+      "source": "fntimes.com",
+      "link": "https://www.fntimes.com/html/view.php?ud=202612242200085296dd55077bc2_18"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:02:00+09:00",
+      "title": "[살집 말집] '엘리프 진주', 84㎡ 5.29억…'완판' 웰가보다 저렴",
+      "snippet": "27일 한국부동산원 청약홈에 따르면 진주시 판문동 242-1번지 일대 판문지구 도시개발사업 2블록에 들어서는 이 단지가 28일 특별공급을 시작으로 29~30일 일반공급 1·2순위 청약을 실시한다. 지하 2층~지상 최고 25층...",
+      "domain": "straightnews.co.kr",
+      "source": "straightnews.co.kr",
+      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318621"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:02:00+09:00",
+      "title": "곽산업 KB저축銀 대표, AI로 생산성·비용 잡는다 [저축은행 AX 점검 ③]",
+      "snippet": "심사에는 부동산 정보와 카드 사용 패턴, 금융결제원 자동이체 정보, 휴대폰 소액결제 정보 등 비금융 대안정보로 개인과 개인사업자 대상 대안정보 모델을 개발해 기존 신용평가 등급과 결합한 대출 승인 기준으로...",
+      "domain": "fntimes.com",
+      "source": "fntimes.com",
+      "link": "https://www.fntimes.com/html/view.php?ud=202612242136424472dd55077bc2_18"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:02:00+09:00",
+      "title": "14억 들던 동작→잠실 갈아타기, 이젠 7억",
+      "snippet": "한국부동산원의 12월 셋째 주(21일 기준) 주간 아파트 가격 동향에 따르면 강남 3구뿐 아니라 성동구(-0.10... 시장에선 내년 초가 부동산 거래 회복의 변곡점이 될 것이란 분석이 나온다. 남혁우 우리은행...",
+      "domain": "joongang.co.kr",
+      "source": "중앙일보",
+      "link": "https://n.news.naver.com/mnews/article/025/0003575463?sid=101"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:02:00+09:00",
+      "title": "[지점 탐방] 메타리치 이룸본부, 역량 갖춘 리더들과 '동반 성장' 체계 ...",
+      "snippet": "■ 부동산·세무 경험 더한 보험 상담… 고객 '자산방어'에 집중 \"보험은 건강을 지키는 것뿐 아니라 내... 부동산과 주식, 세무 등 금융 관련 영업을 하던 당시 자신을 신뢰하던 고객이 보험도 직접 관리해 달라고...",
+      "domain": "insnews.co.kr",
+      "source": "insnews.co.kr",
+      "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94551"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:02:00+09:00",
+      "title": "[올해의 금융권 주요 뉴스 ④] 생산적 금융 실행 원년, 5대 지주 'AI 전환...",
+      "snippet": "금융위원회는 부동산 중심의 자금흐름을 기업대출과 투자 중심으로 전환하는 데 주력했다. 은행권 신규 주택담보대출의 위험가중치(RW) 하한을 15%에서 20%로 높이고, 국민성장펀드의 5개년 조성 규모를 150조원에서...",
+      "domain": "insnews.co.kr",
+      "source": "insnews.co.kr",
+      "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94575"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:02:00+09:00",
+      "title": "기동호 우리금융캐피탈 대표, IB 경쟁력으로 기업금융 포트폴리오 다변...",
+      "snippet": "고위험 자산인 부동산 PF축소하고, 상대적으로 저RWA 상품인 부동산 담보, 인수금융, 유동화 대출 등 담보성 자산을 확대했다. 기업여신 자산 리밸린싱을 통해 기업여신 중 우량등급 비중이 2024년 말 72.1%에서 2026년 11월...",
+      "domain": "fntimes.com",
+      "source": "fntimes.com",
+      "link": "https://www.fntimes.com/html/view.php?ud=2026122721495842938a55064dd1_18"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:02:00+09:00",
+      "title": "[오늘의 운세] 12월 28일 띠별-별자리 운세",
+      "snippet": "집안, 부동산과 관련해 반가운 소식이 찾아듭니다. 평온하게 가라앉은 마음 위로 새로운 기회의 문이 조용히 열리는 시기입니다. *특이사항 : 31일~1일 행운의 여신이 함께합니다. ☞행운의 팁 : 향수 ♏전갈자리...",
+      "domain": "namdonews.com",
+      "source": "namdonews.com",
+      "link": "https://www.namdonews.com/news/articleView.html?idxno=933215"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-28T00:02:00+09:00",
+      "title": "[날씨] 제주도, 5~10mm 비 또는 5~10cm 눈· · ·초속 25m/s 강풍",
+      "snippet": "특히, 당분간 기온이 낮아 내린 비 또는 눈이 얼어 빙판길이 나타나는 곳이 있어 도로가 매우 미끄럽겠으니, 반드시 감속 운행하는 등 교통안전과 보행자 안전사고에 각별히 유의하기 바란다. 한편, 풍랑특보가 발효 중인...",
+      "domain": "gukjenews.com",
+      "source": "gukjenews.com",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793846"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-28T00:02:00+09:00",
+      "title": "[오늘 날씨] 출근길 빙판길 비상…오전까지 중부·내륙 눈, 수도권 2~7㎝",
+      "snippet": "밤사이 쌓인 눈이 녹지 못한 채 얼어붙을 가능성이 큰 만큼 평소보다 서둘러 출근길에 나서는 등 빙판길 안전사고에 유의해야겠다. 27일 기상청에 따르면 28일 전국이 대체로 흐리다가 아침부터 가끔 구름이 많겠다....",
+      "domain": "kyeonggi.com",
+      "source": "kyeonggi.com",
+      "link": "https://n.news.naver.com/mnews/article/666/0000138381?sid=103"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-28T00:02:00+09:00",
+      "title": "LG에너지솔루션 채용·연봉·복지 총정리… 김동명 대표와 실적 반등",
+      "snippet": "산업안전보건청 점검에서 과태료 17만5000달러를 부과받았다. 회사는 사고 예방과 안전보건 체계를 강화하겠다는 방침이다. ESS와 원통형 제품의 성장세, 해외 사업장의 안전과 소송이 앞으로 실적을 가를 변수다.",
+      "domain": "newsclaim.co.kr",
+      "source": "newsclaim.co.kr",
+      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088683"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:01:00+09:00",
+      "title": "\"새해 대출 문 다시 열리나\"…5대 은행, 가계대출 영업 재개 셈법",
+      "snippet": "한국부동산원에 따르면 이달 둘째 주 서울 아파트 매매가격은 전주보다 0.10% 하락하며 3주 연속 내림세를 보였다. 내년 은행권 가계대출 시장은 영업 정상화와 총량 관리가 동시에 진행되는 양상을 보일 전망이다. 연말...",
+      "domain": "tf.co.kr",
+      "source": "tf.co.kr",
+      "link": "https://n.news.naver.com/mnews/article/629/0000565550?sid=101"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:01:00+09:00",
+      "title": "48억 vs 45억…KBO 최고 연봉, 일본 제쳤다",
+      "snippet": "류 전 단장은 “부동산만 해도 ‘보이지 않는 손’이 작동하지 않기 때문에 정부가 규제한다. 지나친 몸값 폭등을 막기 위해 2023년 샐러리캡을 도입했다”고 말했다. 그러나 “구단들 스스로 2년 뒤 상한액을 20...",
+      "domain": "joongang.co.kr",
+      "source": "중앙일보",
+      "link": "https://m.sports.naver.com/kbaseball/article/025/0003575451"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:01:00+09:00",
+      "title": "['26 서울시]사상 첫 5선 시장 탄생…사법리스크도 덜어낸 오세훈",
+      "snippet": "서울시는 부동산 이슈로도 한 해를 달궜다. 정부와 주택 정책을 두고 줄다리기를 이어갔다. 한강버스 의혹, 세운4구역 재개발 문제 등을 놓고도 정부와 갈등을 보였다. 오 시장은 지난 6·3 지방선거에서 서울시 전체...",
+      "domain": "tf.co.kr",
+      "source": "tf.co.kr",
+      "link": "https://n.news.naver.com/mnews/article/629/0000565546?sid=102"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "title": "아파트 공용관리비 대단지일수록 덜낸다",
+      "snippet": "KES는 기존 업계 4개사가 통합해 지난달 출범한 부동산 관리 전문기업이다. 공용관리비는 경비·청소·승강기·수선 등에 해당되는 고정비가 대부분을 차지한다. 단지마다 기본적으로 필요한 관리 인력과 경비...",
+      "domain": "kmib.co.kr",
+      "source": "국민일보",
+      "link": "https://n.news.naver.com/mnews/article/005/0001893697?sid=101"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "title": "이종석, 청담 신축빌딩 162억에 매입…\"부자들은 건물만 보지 않는다\"",
+      "snippet": "공실 위험을 줄이는 동시에 사업 기반과 부동산 자산을 함께 확보하려는 고액 자산가들의 투자 전략을 보여주는 사례라는 평가다. 24일 유튜브 채널 '빌딩이사부' 및 부동산 업계에 따르면 이종석은 2025년 12월 청담동...",
+      "domain": "newsis.com",
+      "source": "뉴시스",
+      "link": "https://m.entertain.naver.com/article/003/0014408626"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "title": "[오늘의 운세] 2026년 12월 28일 월요일(음력 11월 20일/병자(丙子)/띠별...",
+      "snippet": "즐거운 이야기가 끝없이 이어진다. 59년생 눈여겨보던 부동산이 알맞은 값에 나와 계약까지 순조롭다. 47, 35년생 말없이 손을 잡아 주는 가족이 있어 시린 마음이 포근해진다. 운세지수 88%. 금전 90 건강 85 애정 90",
+      "domain": "joongboo.com",
+      "source": "joongboo.com",
+      "link": "https://www.joongboo.com/news/articleView.html?idxno=363746295"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "title": "배당보다 자사주 매입 택한 한샘…주주환원 규모 순이익 웃돌아",
+      "snippet": "부동산 거래가 부진하거나 가계의 소비 여력이 줄어들면 가구 교체와 리모델링 수요도 위축될 수 있다. 자사주 매입이 주가의 하방을 지지하는 역할을 하더라도 영업 실적이 회복되지 않으면 기업가치 상승에는 한계가...",
+      "domain": "pinpointnews.co.kr",
+      "source": "pinpointnews.co.kr",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518021"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "title": "\"폭락도 폭등도 없다\"…전문가가 내다본 내년 서울 집값",
+      "snippet": "한문도 연세대 금융부동산학과 겸임교수는 지난 24일 유튜브 채널 '부티플 - 부의 배수를 높여라'에서 \"지금은... 종합부동산세 과세 기준일인 6월 1일을 앞두고 매물이 늘어나는 가운데 연초 대출 여건 개선에 따른 매수세가...",
+      "domain": "newsis.com",
+      "source": "뉴시스",
+      "link": "https://n.news.naver.com/mnews/article/003/0014408632?sid=101"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "title": "\"철강, 보호무역과 中 공급과잉이 국내업체 성장을 제약\"",
+      "snippet": "부동산 경기 침체와 내수 부진이 지속되는 영향이다. 중국 외 지역의 철강 수요는 9억8000만톤으로 4.0... 중국은 부동산 경기 침체로 내수 판매가 부진한 상황에서도 잉여 생산물량을 해외 시장에 공급하려는 움직임을...",
+      "domain": "junggi.co.kr",
+      "source": "junggi.co.kr",
+      "link": "https://www.junggi.co.kr/news/articleView.html?idxno=39020"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "title": "[광주·전남 오늘(28일) 날씨] 아침까지 북부 내륙 1~3㎝ 눈…광주 최저...",
+      "snippet": "눈이나 비가 내린 내륙 등에서는 낮은 기온 탓에 도로가 얼어붙어 빙판길과 도로 살얼음이 나타날 수 있으니 출근길 교량과 고가도로 그리고 터널 입·출구 등에서의 교통안전과 보행자 낙상 사고에 각별히 주의해야...",
+      "domain": "thefairnews.co.kr",
+      "source": "thefairnews.co.kr",
+      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98950"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "title": "[전북 오늘(28일) 날씨] 아침까지 내륙 1~3㎝ 눈…전주 최저 0도·최고 7...",
+      "snippet": "눈이나 비가 내린 내륙 등에서는 낮은 기온 탓에 도로가 얼어붙어 빙판길과 도로 살얼음이 나타날 수 있으니 월요일 출근길 교량과 고가도로 그리고 터널 입·출구 등에서의 교통안전과 보행자 낙상 사고에 각별히...",
+      "domain": "thefairnews.co.kr",
+      "source": "thefairnews.co.kr",
+      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98951"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "title": "[서울·인천·경기 오늘(28일) 날씨] 새벽 시간당 1~3㎝ 강한 눈…출근길...",
+      "snippet": "특히 내린 비나 눈이 얼어붙으면서 교량과 고가도로 그리고 터널 입·출구 등에 빙판길과 도로 살얼음이 나타날 수 있으니 월요일 출근길 교통안전과 보행자 낙상 사고에 각별히 주의해야 한다. 서해상에서는 바람이...",
+      "domain": "thefairnews.co.kr",
+      "source": "thefairnews.co.kr",
+      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98947"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "title": "[강원 오늘(28일) 날씨] 강원 내륙·산지 최대 7㎝ 눈…춘천 최저 영하 ...",
+      "snippet": "특히 내린 비나 눈이 얼어붙으면서 교량과 고가도로 그리고 터널 입·출구 등에 빙판길과 도로 살얼음이 나타날 수 있으니 출근길 교통안전과 보행자 낙상 사고에 각별히 주의해야 한다. 해상에서도 강한 바람과 높은...",
+      "domain": "thefairnews.co.kr",
+      "source": "thefairnews.co.kr",
+      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98954"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "title": "[대전·세종·충남 오늘(28일) 날씨] 아침까지 서해안 최대 5㎝ 눈…대전...",
+      "snippet": "눈이나 비가 내린 지역에서는 낮은 기온 탓에 도로가 얼어붙어 빙판길과 도로 살얼음이 나타날 수 있으니 출근길 교량과 고가도로 그리고 터널 입·출구 등에서의 교통안전과 보행자 낙상 사고에 각별히 주의해야...",
+      "domain": "thefairnews.co.kr",
+      "source": "thefairnews.co.kr",
+      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98952"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "title": "[대구·경북 오늘(28일) 날씨] 아침까지 내륙·산지 1㎝ 안팎 눈…대구 ...",
+      "snippet": "눈이나 비가 내린 경북 내륙과 산지 등에서는 낮은 기온 탓에 도로가 얼어붙어 빙판길과 도로 살얼음이 나타날 수 있으니 출근길 교량과 고가도로 그리고 터널 입·출구 등에서의 교통안전과 보행자 낙상 사고에 각별히...",
+      "domain": "thefairnews.co.kr",
+      "source": "thefairnews.co.kr",
+      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98949"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "title": "[부산·울산·경남 오늘(28일) 날씨] 아침까지 경남 서부 내륙 1㎝ 안팎...",
+      "snippet": "눈이나 비가 내린 경남 서부 내륙 등에서는 기온이 낮아지며 도로가 얼어붙어 빙판길과 도로 살얼음이 나타날 수 있으니 월요일 출근길 교량과 고가도로 그리고 터널 입·출구 등에서의 교통안전과 보행자 낙상 사고...",
+      "domain": "thefairnews.co.kr",
+      "source": "thefairnews.co.kr",
+      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98948"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "title": "[충북 오늘(28일) 날씨] 아침까지 북부 1~3㎝ 눈…청주 최저 영하 2도·최...",
+      "snippet": "눈이나 비가 내린 지역에서는 낮은 기온 탓에 도로가 얼어붙어 빙판길과 도로 살얼음이 나타날 수 있으니 출근길 교량과 고가도로 그리고 터널 입·출구 등에서의 교통안전과 보행자 낙상 사고에 각별히 주의해야 한다.",
+      "domain": "thefairnews.co.kr",
+      "source": "thefairnews.co.kr",
+      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98953"
+    },
+    {
+      "category": "bitcoin",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "title": "몰래 집 담보, 코인 1.5억 날린 남편…전문가 “투기 채무는 연대책임 ...",
+      "snippet": "그는 \"비트코인을 비롯한 코인은 이자나 배당, 임대료 같은 현금 흐름이 없어 금리와 역의 관계에 있다\"며 \"고금리 국면의 하락장에 없던 돈인 대출까지 끌어다 투자한 것은 정말 무책임하다\"고 지적했다. 이어 \"아내 몰래...",
+      "domain": "newsis.com",
+      "source": "뉴시스",
+      "link": "https://n.news.naver.com/mnews/article/003/0014408640?sid=101"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-27T23:52:00+09:00",
+      "title": "[경제인칼럼] 쇠락하는 상권·늘어나는 빈 상가 해법 찾아야 - 정지영 (...",
+      "snippet": "정부의 부동산 정책과 사회적 관심은 대부분 주택시장에 집중돼 있다. 그러나 빠르게 쇠락하는 상권과 비주거용 부동산의 공실 문제에 대한 사회적 논의는 턱없이 부족한 실정이다. 한국부동산원의 2026년 3분기...",
+      "domain": "knnews.co.kr",
+      "source": "knnews.co.kr",
+      "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1558450"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-27T23:50:00+09:00",
+      "title": "성남시, 제설 비상 체계 전격 가동…인력 341명 총동원",
+      "snippet": "이에 주요 간선도로, 고갯길, 경사·곡선 구간 등 결빙 취약 지점을 중심으로 제설제를 선제적으로 살포하고 도로 결빙에 따른 안전사고 예방을 위해 현장 순찰을 강화했다. 아울러 시는 총괄 체계를 가동해 강설 상황과...",
+      "domain": "cwn.kr",
+      "source": "cwn.kr",
+      "link": "https://www.cwn.kr/news/articleView.html?idxno=65131"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-27T23:40:00+09:00",
+      "title": "이 대통령 \"집값 경착륙해도 실질가치 이하까진 개입 않을 것\"",
+      "snippet": "그러면서 나라를 망치고 서민들의 내 집 마련 꿈을 해치는 부동산 투기는 반드시 청산돼야 한다며, 국민께서 권한과 책임을 주셨으니 대한민국의 미래를 위해 강남불패신화를 딛고 반드시 이루겠다고 강조했습니다.",
+      "domain": "ytn.co.kr",
+      "source": "YTN",
+      "link": "https://n.news.naver.com/mnews/article/052/0002452549?sid=100"
+    },
+    {
+      "category": "realestate",
+      "pubDate": "2026-12-27T23:34:00+09:00",
+      "title": "\"전 세계 집값, 줄줄이 폭락...더 떨어질 수도\"",
+      "snippet": "특히 고물가에 금리까지 계속 오르면서 부동산 시장을 계속 짓누를 경우 더 떨어질 가능성이 작지... [게리 응 / 홍콩 투자은행 수석 분석가 : 그런 점에서 볼 때, 중국 부동산 업계의 황금기가 이미 끝났음을 의미한다고...",
+      "domain": "ytn.co.kr",
+      "source": "YTN",
+      "link": "https://n.news.naver.com/mnews/article/052/0002452550?sid=104"
+    },
+    {
+      "category": "safety",
+      "pubDate": "2026-12-27T23:33:00+09:00",
+      "title": "'모자에 장갑까지 중무장'...강추위에 꽁꽁 언 휴일",
+      "snippet": "있는 만큼 차량 운행에도 안전거리를 충분히 확보하는 등 교통 안전에도 신경 써야 합니다. 매서웠던 한파는 한풀 꺾이겠지만, 곳곳에 안전사고 위험이 큰 만큼 세심한 주의가 필요합니다. YTN 김기수입니다. 영상기자 : 원인식",
+      "domain": "ytn.co.kr",
+      "source": "YTN",
+      "link": "https://n.news.naver.com/mnews/article/052/0002452544?sid=102"
+    },
+    {
       "category": "economy",
       "pubDate": "2026-12-27T23:26:00+09:00",
       "title": "음성군, 지역사랑상품권 우수 지방정부 선정",
@@ -20114,1392 +21707,6 @@
       "domain": "newsfreezone.co.kr",
       "source": "newsfreezone.co.kr",
       "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726078"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-26T04:30:00+09:00",
-      "title": "\"세종 이사는 어렵고...\" 의외의 수혜지는 이곳? 직장인들 주목하는 이...",
-      "snippet": "한 부동산업계 관계자는 \"2차 공공기관 지방 이전이 본격화하더라도 배우자나 가족 생활권까지 포함하면 지방에서 주택을 마련하는 수요로 직결되기는 어렵다\"며 \"수도권의 기존 주택을 유지한 채 세종에 소형 임차...",
-      "domain": "mt.co.kr",
-      "source": "머니투데이",
-      "link": "https://n.news.naver.com/mnews/article/008/0005460308?sid=101"
-    },
-    {
-      "category": "bitcoin",
-      "pubDate": "2026-12-26T04:24:00+09:00",
-      "title": "테라 클래식(LUNC), 10.5억 개 보안감사 표결 마감 임박…반대표 99.8% '거...",
-      "snippet": "같은 시각 업비트 비트코인(BTC)은 6,675만8,000원(0.90% 상승), 이더리움(ETH) 212만6,000원(+1.24%), 엑스알피(XRP) 1,100원(+0.92%), 솔라나(SOL) 8만2,350원(+0.06%), 테더(USDT) 1,351원(+0.37%)을 나타냈다.",
-      "domain": "jemin.com",
-      "source": "jemin.com",
-      "link": "https://www.jemin.com/news/articleView.html?idxno=855216"
-    },
-    {
-      "category": "bitcoin",
-      "pubDate": "2026-12-26T04:12:00+09:00",
-      "title": "홍콩 첫 스테이블코인 면허 발급…아시아 규제, 한국·일본·대만까지 ...",
-      "snippet": "한국과 일본, 싱가포르, 대만이 각자 다른 방식으로 법과 세제를 손봤지만 스테이블코인이 공통 의제였다.“규제가 선명해야 기관이 움직인다”…결제 현장의 목소리비트고 싱가포르 법인의 안젤라 앙...",
-      "domain": "wikitree.co.kr",
-      "source": "wikitree.co.kr",
-      "link": "https://www.wikitree.co.kr/articles/1186476"
-    },
-    {
-      "category": "bitcoin",
-      "pubDate": "2026-12-26T04:12:00+09:00",
-      "title": "이더리움(ETH) 스테이킹 리도, 런치노드 인프라 침해에 검증인 전량 선...",
-      "snippet": "26일 오전 4시 7분 업비트에서 이더리움(ETH)은 1.43% 오른 213만원, 비트코인(BTC)은 0.93% 오른 6,677만7,000원이다. 코인게코에서 리도다오(LDO)는 0.25% 내린 0.2166달러다. 리도다오는 업비트 원화 시장에 상장돼 있지...",
-      "domain": "jemin.com",
-      "source": "jemin.com",
-      "link": "https://www.jemin.com/news/articleView.html?idxno=855215"
-    },
-    {
-      "category": "safety",
-      "pubDate": "2026-12-26T04:01:00+09:00",
-      "title": "대구·경북 한파특보 속 강추위…아침 -13도·한낮 0도",
-      "snippet": "바다의 물결은 동해 남부·중부 앞바다에서 1~5m, 먼바다에서 3~5m로 일겠다. 대구기상청 관계자는 \"당분간 바람이 순간풍속 15㎧ 이상으로 매우 강하게 불겠으니 시설물 관리와 안전사고에 유의하기 바란다\"고 말했다.",
-      "domain": "newsis.com",
-      "source": "뉴시스",
-      "link": "https://n.news.naver.com/mnews/article/003/0014407082?sid=102"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-26T04:00:00+09:00",
-      "title": "지방 중대형 아파트 공급 비중 56.7%···3년 만에 최저",
-      "snippet": "26일 부동산 전문 리서치업체 리얼투데이에 따르면 2025년 12월부터 2026년 11월까지 최근 1년간 전국 중대형 아파트 분양물량 가운데 지방이 차지하는 비중은 56.7%로 집계됐다. 2023년 12월~2024년 11월 60.8%, 2024년 12월~2025년...",
-      "domain": "smartbizn.com",
-      "source": "smartbizn.com",
-      "link": "https://www.smartbizn.com/news/articleView.html?idxno=163548"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-26T03:36:00+09:00",
-      "title": "[지윤철학원의 오늘의 운세] 2026년 12월 26일 토요일 띠별 운세",
-      "snippet": "부동산을 고르고 있다면 남쪽으로 가라. 50, 38년생 전화위복의 기회로 만들어야 한다. 운세지수 94%. 금전 90 건강 95 애정 95 오늘의 토끼(卯)띠 운세 -> 99, 87년생 두 사람의 믿음이 바위처럼 굳건해 누구도 끼어들...",
-      "domain": "news2day.co.kr",
-      "source": "news2day.co.kr",
-      "link": "https://www.news2day.co.kr/article/20261224500278"
-    },
-    {
-      "category": "bitcoin",
-      "pubDate": "2026-12-26T03:12:00+09:00",
-      "title": "카일 사마니, 팔콘엑스로 27만여 개 솔라나(SOL) 입금…헤이즈와 10만달...",
-      "snippet": "26일 오전 3시6분 코인게코에서는 하이퍼리퀴드 68.85달러(6월 2일 대비 6.3% 하락), 솔라나 60.84달러(25.0% 하락)로 격차는 18.7%포인트 안팎이다. 두 종목 모두 내렸어도 낙폭이 작은 쪽이 이긴다. 업비트에서 이날...",
-      "domain": "jemin.com",
-      "source": "jemin.com",
-      "link": "https://www.jemin.com/news/articleView.html?idxno=855212"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-26T03:03:00+09:00",
-      "title": "'재산만 1조4735억' 메시, 은퇴 준비 스케일이 다르다! 호텔 7곳+부동산...",
-      "snippet": "스페인 축구단 두 곳을 인수하는 데 그치지 않고 호텔과 부동산, 외식업, 콘텐츠 제작, 정보기술(IT)... 최근 1년 사이 스페인 축구단 두 곳을 인수하는 계약을 체결했고 바비 인형 모델로 발탁되는 한편 부동산과 유통...",
-      "domain": "spotvnews.co.kr",
-      "source": "spotvnews.co.kr",
-      "link": "https://m.sports.naver.com/wfootball/article/477/0000645347"
-    },
-    {
-      "category": "safety",
-      "pubDate": "2026-12-26T03:00:00+09:00",
-      "title": "[오늘 날씨] 충청·전라·제주 '많은 눈'…아침 최저 -16도 '강추위'",
-      "snippet": "만조 시간대에는 해수면 높이도 상승하는 만큼 해안가 저지대 침수와 안전사고에 유의해야 한다. 서울 여의도한강공원에서 시민들이 추위를 피해 발걸음을 옮기고 있다. [사진=연합뉴스]",
-      "domain": "youthdaily.co.kr",
-      "source": "youthdaily.co.kr",
-      "link": "https://www.youthdaily.co.kr/news/article.html?no=231681"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T02:34:00+09:00",
-      "title": "[2026 핫이슈! 방산 분야③] K-방산 호황에 전국 지자체 '방산도시' 경쟁",
-      "snippet": "방위산업이 지역경제 활성화와 양질의 일자리 창출을 견인할 미래 전략산업으로 주목받으면서... 지역의 주력산업과 방위산업의 결합은 산업구조 고도화와 지역경제 활성화 측면에서도 의미가 크다. 다만 정부 지원사업...",
-      "domain": "goodmorningcc.com",
-      "source": "goodmorningcc.com",
-      "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458351"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T02:34:00+09:00",
-      "title": "트럼프 \"모두 메리 크리스마스…강도·살인범 빼고\"(종합)",
-      "snippet": "그는 취업자 수와 1인당 자산이 역대 최대이고 빈곤율은 사상 최저라며 경제 성과를 자찬한 뒤 \"미국은 다시 위대해졌다. 머지않아 그 어느 때보다 위대해질 것\"이라고 적었다. 트럼프 대통령은 지난해 성탄절 전날엔...",
-      "domain": "news1.kr",
-      "source": "뉴스1",
-      "link": "https://n.news.naver.com/mnews/article/421/0009365289?sid=104"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T02:18:00+09:00",
-      "title": "정읍시, 2027년 민선 9기 공약 실행 본격화... 시민 체감형 성과 창출에...",
-      "snippet": "지역경제 활성화와 미래 성장동력 확보, 시민 생활환경 개선에 속도를 낼 방침이다. 올해 정읍시는 정읍사랑상품권 1080억 원 발행과 소상공인 안정지원금 지급을 통해 민생경제 회복을 지원했으며 제약산업...",
-      "domain": "newstnt.com",
-      "source": "newstnt.com",
-      "link": "https://www.newstnt.com/news/articleView.html?idxno=735896"
-    },
-    {
-      "category": "bitcoin",
-      "pubDate": "2026-12-26T02:18:00+09:00",
-      "title": "플라톤(LAT), 무단 발행 사고 일주일 만에 메인넷 정상화…첫 배치 소각",
-      "snippet": "10% 올랐고 시가총액은 약 54만5,000달러다. 업비트에서 비트코인(BTC)은 6,681만6,000원(+0.99%), 이더리움(ETH) 213만원(+1.43%), 엑스알피(리플)XRP 1,097원(+0.64%)에 거래됐다. 공포·탐욕 지수는 '극단적 공포'인 15였다.",
-      "domain": "jemin.com",
-      "source": "jemin.com",
-      "link": "https://www.jemin.com/news/articleView.html?idxno=855209"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T02:15:00+09:00",
-      "title": "188억 벌고 코카콜라와 거액 계약!…필리핀 스타, 전세계 광고 시장 강타...",
-      "snippet": "지난 8월 미국의 세계적인 경제전문지 포브스는 이알라의 성장세를 집중 조명하면서 내년에는 전 세계 여성 스포츠 선수 중 수입 2위에 오를 가능성까지 제기했다. 앞서 코카콜라 필리핀 지사와 계약을 맺었던...",
-      "domain": "xportsnews.com",
-      "source": "xportsnews.com",
-      "link": "https://m.sports.naver.com/general/article/311/0002093296"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T02:13:00+09:00",
-      "title": "트럼프, 성탄절에도 불법 이민자 비난…중간선거 참패 책임 부인(종합)",
-      "snippet": "트럼프 대통령은 또다른 게시물에서 자신의 정책으로 범죄 감소와 불법 이민 단속, 경제 등 각 분야에서... 트럼프 대통령은 \"경제적 번영을 나타내는 지표들은 역대 최고 수준이다. 현재 일하는 사람은 미국 역사상 어느...",
-      "domain": "newsis.com",
-      "source": "뉴시스",
-      "link": "https://n.news.naver.com/mnews/article/003/0014407079?sid=104"
-    },
-    {
-      "category": "bitcoin",
-      "pubDate": "2026-12-26T02:10:00+09:00",
-      "title": "채굴사 AI 용량 1.5GW 가동…라이엇은 계약 1,151MW 중 25MW만 임대료 낸...",
-      "snippet": "비트코인 채굴사 라이엇 플랫폼스(Riot Platforms)는 1,151MW(메가와트) 규모의 계약을 맺었지만 세입자가 임대료를 내는 것으로 확인된 용량은 25MW에 그친다. 계약분의 2% 남짓이다.분석 매체 디에너지매그(TheEnergyMag)는...",
-      "domain": "wikitree.co.kr",
-      "source": "wikitree.co.kr",
-      "link": "https://www.wikitree.co.kr/articles/1186471"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T02:06:00+09:00",
-      "title": "[김영권의 기업 이야기]⑤ 토종 의류 브랜드의 저력",
-      "snippet": "사진=한국금융경제신문 DB 한국금융경제신문=김영권 기자 | 1980년 9월 23일 서울 이화여대 앞에 두 평 남짓한 옷가게가 문을 열었다. 박성수 이랜드그룹 창업회장이 500만원을 밑천으로 시작한 '잉글런드'로, 훗날...",
-      "domain": "kfenews.co.kr",
-      "source": "kfenews.co.kr",
-      "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670740"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T02:04:00+09:00",
-      "title": "주낙영 경주시장 “원전도시 경주 홀대”…공공기관 지방이전 재고 촉구",
-      "snippet": "주 시장은 “한국마사회와 마사회시설관리를 유치한 영천시에 축하를 드린다”며 “인접 도시인 만큼 우리 지역경제에도 큰 도움이 될 것으로 기대한다”고 밝혔다.그러나 한국원자력안전재단의 김천 배치에 대해서는...",
-      "domain": "kbsm.net",
-      "source": "kbsm.net",
-      "link": "https://www.kbsm.net/news/view.php?idx=547480"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T02:04:00+09:00",
-      "title": "경주 지역 인재 육성과 교육발전을 위해 장학금 기탁 이어져",
-      "snippet": "누적 장학금 기탁액은 8천150만원이다.이순원 지부장은 “지역 학생들이 경제적 부담을 덜고 학업에 전념하는 데 조금이나마 도움이 되길 바란다”며 “앞으로도 지역사회와 함께 성장하며 나눔을 실천하겠다”고...",
-      "domain": "kbsm.net",
-      "source": "kbsm.net",
-      "link": "https://www.kbsm.net/news/view.php?idx=547481"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T02:00:00+09:00",
-      "title": "2027년 증시 폭락한다면?…워런 버핏은 이렇게 했다",
-      "snippet": "매체는 \"버핏은 시장에 공포가 만연할 때 경제적 낙관론이 지배하는 시기에는 확보하기 어려운 유리한 조건으로 투자할 기회가 생긴다는 점을 이해하고 있었다\"고 분석했다. 내년 주식시장 폭락한다면 어떻게 해야 할까...",
-      "domain": "newsis.com",
-      "source": "뉴시스",
-      "link": "https://n.news.naver.com/mnews/article/003/0014407078?sid=104"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:56:00+09:00",
-      "title": "조지연 의원, 남천하이패스IC 4방향 연결 승인 성사",
-      "snippet": "이번 승인은 당초 경제성평가 결과에 따라 3방향으로 계획됐던 사업을 4방향으로 확대할 수 있게 됐다는... 당초 경산시는 경제성평가(B/C) 결과를 고려해 4방향 대신 3방향으로 사업을 계획했다. 이에 조 의원은 4방향 IC...",
-      "domain": "hidomin.com",
-      "source": "hidomin.com",
-      "link": "https://www.hidomin.com/news/articleView.html?idxno=735398"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-26T01:52:00+09:00",
-      "title": "[카드뉴스로 읽는 오늘의 운세] 12월 26일(토요일) 춘강 구박사가 알려...",
-      "snippet": "71년생 여유 자금, 부동산에 투자하라. 83년생 형제의 일로 희색이 만면해 지리라. 95년생 그동안의 연구결과가 결실을 맺는다. 07년생 무조건 도전하면 이루리라. 금전 ○ 매매 ○ 애정 △ 직장 × 자료제공=구삼원 · 정리...",
-      "domain": "joongdo.co.kr",
-      "source": "joongdo.co.kr",
-      "link": "https://www.joongdo.co.kr/web/view.php?key=20261226010006568"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:48:00+09:00",
-      "title": "[한국은 지금] 경남 거제시, 6.25 전쟁 중 흥남 철수 때 피란민 구조한 ...",
-      "snippet": "6%)가 통일 이후 사회적 갈등과 혼란을 꼽았고요, 다음이 경제적 부담(20.7%)을 주된 이유로 제시했습니다. 반면 통일이 필요하다고 응답한 젊은이들은 가장 많은 비율(34.4%)이 전쟁 위협 해소 등 안보 이익을 이유로...",
-      "domain": "voakorea.com",
-      "source": "voakorea.com",
-      "link": "https://www.voakorea.com/a/christmas-meredith-victory/8240067.html"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:44:00+09:00",
-      "title": "쏟아지는 ‘AI 비서’… 쇼핑몰-배달앱 제휴 등 시장 선점 치열",
-      "snippet": "국내에서도 인공지능(AI) 에이전트를 중심으로 ‘토큰 경제’ 생태계가 형성되고 있다. 물건을 사거나 음식을 주문하는 일까지 AI에 맡길 수 있게 되면서 온라인 쇼핑몰과 배달 애플리케이션(앱) 등 플랫폼이 앞다퉈 AI...",
-      "domain": "donga.com",
-      "source": "동아일보",
-      "link": "https://n.news.naver.com/mnews/article/020/0003772605?sid=101"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:44:00+09:00",
-      "title": "'우후죽순' 지자체 유튜브...순기능 하려면?",
-      "snippet": "온라인 환경에서 인지도를 얻어서 그 관광이나 지역 경제에 대한 관심으로 이어지게 (해야 합니다).] 인적, 물적 자산이 투입되는 지역 유튜브 홍보. 젊은 층에 지역 인지도를 제고하는 등 순기능을 발휘하기 위한 과도기를...",
-      "domain": "ytn.co.kr",
-      "source": "YTN",
-      "link": "https://n.news.naver.com/mnews/article/052/0002451987?sid=102"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:43:00+09:00",
-      "title": "[책의 향기]공부도 노동도 민주주의도 표류… 앞길을 비춰줄 ‘書光’은...",
-      "snippet": "프랑스의 외과의사와 경제학자가 함께 쓴 인문교양서다. 분석과 번역, 글쓰기 같은 지적 능력을 누구나... 노벨 경제학상을 받은 미국 매사추세츠공대(MIT) 교수가 쓴 사회과학서. 저자는 자유민주주의 위기의 뿌리를...",
-      "domain": "donga.com",
-      "source": "동아일보",
-      "link": "https://n.news.naver.com/mnews/article/020/0003772592?sid=103"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:43:00+09:00",
-      "title": "WP “韓, 기업들 출산 장려책에 선진국들 못이룬 출산율 반등”",
-      "snippet": "WP는 “수년간 재정 지출을 통해 인구 위기에서 벗어나려다 실패한 한국이 출산과 양육에 따른 경제적 부담을 덜어줄 민간 기업의 잠재력을 발견하고 있다”고 진단했다.",
-      "domain": "donga.com",
-      "source": "동아일보",
-      "link": "https://n.news.naver.com/mnews/article/020/0003772598?sid=102"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:43:00+09:00",
-      "title": "트럼프, 의회 압박에 ‘거부권’ 접어… 中 “무역질서 파괴 단호 대응...",
-      "snippet": "중국 외교부는 25일 “미국은 경제·무역·과학기술을 정치화하고 무기화하는 것을 멈춰야 한다”며 이 법이 국제 경제와 무역 질서를 심각히 파괴할 것이라고 주장했다. 같은 날 중국공산당 기관지 런민일보는 “외부...",
-      "domain": "donga.com",
-      "source": "동아일보",
-      "link": "https://n.news.naver.com/mnews/article/020/0003772596?sid=104"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:43:00+09:00",
-      "title": "AI 부리는 최대 큰손은 AI 에이전트… 토큰 사용량 79% 차지",
-      "snippet": "“프로그램 오류를 찾아 고쳐 줘.” 개발자가 인공지능(AI)에 이렇게 지시하면 ‘코딩 에이전트’는 관련 파일을 찾아 오류의 원인을 분석하고 코드를 수정한다. 프로그램을 직접 실행해 제대로 작동하는지 확인하고...",
-      "domain": "donga.com",
-      "source": "동아일보",
-      "link": "https://n.news.naver.com/mnews/article/020/0003772604?sid=101"
-    },
-    {
-      "category": "bitcoin",
-      "pubDate": "2026-12-26T01:43:00+09:00",
-      "title": "AI 보안 위협에 비트코인 가격 45% 뚝… 내년 목표가 ‘반토막’",
-      "snippet": "‘디지털 금’으로 불리는 비트코인 가격은 올해 들어 약 45% 하락했다. 미국 금리 인상과 기관 자금 이탈로 약세가 이어지던 중 인공지능(AI)이 기존 암호 체계를 위협할 수 있다는 불안까지 겹친 결과다. 글로벌...",
-      "domain": "donga.com",
-      "source": "동아일보",
-      "link": "https://n.news.naver.com/mnews/article/020/0003772593?sid=101"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:42:00+09:00",
-      "title": "李 “국민에 귀 기울일 것” 성탄 메시지… 조희대 탄핵-한준호 임명엔...",
-      "snippet": "최근 국정 지지율 하락의 기저에는 민생 경제의 어려움과 주가 하락 등 구조적 요인이 자리하고 있다는 것. 청와대 고위 관계자는 “지금은 민생에 올인해야 한다. 국정 중심을 민생에 맞출 것”이라며 “내년도 예산을...",
-      "domain": "donga.com",
-      "source": "동아일보",
-      "link": "https://n.news.naver.com/mnews/article/020/0003772570?sid=100"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:42:00+09:00",
-      "title": "반도체 죄는 美, 희토류 쥔 中… 무역휴전 살얼음",
-      "snippet": "궈자쿤(郭嘉昆) 중국 외교부 대변인은 25일 “이 법안은 양국 정상 간 공감대와 양측의 경제·무역 협의 결과에 크게 어긋나며 양국 관계를 심각하게 훼손한다”고 반발했다. 주미 중국대사관 또한 24일 “미국이 무역과...",
-      "domain": "donga.com",
-      "source": "동아일보",
-      "link": "https://n.news.naver.com/mnews/article/020/0003772579?sid=104"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:42:00+09:00",
-      "title": "曺탄핵 역풍에… ‘헌재의 시간’ 서두르는 조희대",
-      "snippet": "다만 청와대 관계자는 “헌법기관의 고유한 권한 행사와 헌법적 절차를 존중한다는 입장에 변함이 없다”며 “민생경제 회복이 제일 중요한 만큼 모든 국정의 중심을 그쪽으로 잡아 나갈 것”이라고 했다. 이를 두고...",
-      "domain": "donga.com",
-      "source": "동아일보",
-      "link": "https://n.news.naver.com/mnews/article/020/0003772580?sid=102"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:40:00+09:00",
-      "title": "미군, 對中 사이버戰 역량 집중…\"핵심 동맹과 제1도련선 방어\"",
-      "snippet": "국방부는 \"우리의 적대 세력은 미국의 군사적·경제적·기술적 우위를 약화하기 위해 조율된 작전을 벌이고 있다\"며 \"이들은 우리의 군사 기밀과 지식 재산을 탈취하고, 자국의 군 현대화와 국내 산업 발전을 촉진하며...",
-      "domain": "yna.co.kr",
-      "source": "연합뉴스",
-      "link": "https://n.news.naver.com/mnews/article/001/0016520627?sid=104"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:34:00+09:00",
-      "title": "연말연시 뉴욕 증시에 산타가 올까요...뉴욕증권거래소 르포",
-      "snippet": "큰 매도세는 끝났다고 보고 싶고 이제부터는 반등할 수 있길 바랍니다.] 시장에선 미국 기업들의 실적 호조 기대감이 커 소비와 고용, 성장률 등 경제 지표가 받쳐주면 새해에 강세장이 펼쳐질 것으로 예상하고 있습니다....",
-      "domain": "ytn.co.kr",
-      "source": "YTN",
-      "link": "https://n.news.naver.com/mnews/article/052/0002451981?sid=104"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:32:00+09:00",
-      "title": "새해 앞두고 중동에 긴장과 불확실성 ‘여전’",
-      "snippet": "자국 경제가 공격의 표적이 되는 것도 용납하지 않을 것이라고 강조했습니다.스콧 베선트 미국 재무장관은... 이어 해상 봉쇄와 경제적 고립 작전(Operation Economic Outcast)으로 석유 수익이 죽음을 초래하는 부패한 악순환을...",
-      "domain": "voakorea.com",
-      "source": "voakorea.com",
-      "link": "https://www.voakorea.com/a/us-iran/8240051.html"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:30:00+09:00",
-      "title": "[뉴스이슈&비즈] 4대 금융지주 새해 3대 키워드…AI혁신·서민금융·해킹...",
-      "snippet": "소상공인과 자영업자, 청년 등의 채무조정과 신용회복, 경제적 자립 지원을 체계적으로 추진하기 위해서다. 투자금융과 기업금융, 자본시장, 글로벌본부는 생산적금융총괄 산하에 배치했다. 정보보호 조직 개편도...",
-      "domain": "issuenbiz.com",
-      "source": "issuenbiz.com",
-      "link": "http://www.issuenbiz.com/news/articleView.html?idxno=83026"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:24:00+09:00",
-      "title": "[outlook] “호헌 철폐” 86세대 독주 끝났다…“헌정 수호” 이젠 26세대",
-      "snippet": "87년 민주화 이후 무려 40년 가까운 세월이 흐른 후에야, 이 당연한 진리를 머리로 알고 몸으로 지켜내는 세대가 출현할 수 있었다. 이들이 끌고 갈 대한민국에 희망을 건다. 노정태 작가·경제사회연구원 전문위원",
-      "domain": "joongang.co.kr",
-      "source": "중앙일보",
-      "link": "https://n.news.naver.com/mnews/article/353/0000057776?sid=100"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:22:00+09:00",
-      "title": "진보 학자도 갈라졌다, 과거 민주당 자문들 “탄핵 우려”",
-      "snippet": "또 문재인 정부 때 국민경제자문회의 부의장을 지낸 이근 서울대 경제학부 교수, 민주당 소속 남인순 국회부의장이 꾸린 ‘K-민주주의 정치개혁 자문위’에 이름을 올린 박원호 서울대 교수 등도 있었다. 박 교수는 선언...",
-      "domain": "joongang.co.kr",
-      "source": "중앙일보",
-      "link": "https://n.news.naver.com/mnews/article/353/0000057775?sid=100"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:14:00+09:00",
-      "title": "칩피크설·금리…주가는 앞당겨 반영했다",
-      "snippet": "거시경제와 기업이익 전망치로 본 2027년 한국 증시의 기상도는 ‘맑음’이다. 한국은행은 내년 우리 경제의 국내총생산(GDP) 성장률을 올해(3.9% 예상)보다 높은 4.1%로 전망하고 있고, 자본시장의 성장률 컨센서스(시장...",
-      "domain": "joongang.co.kr",
-      "source": "중앙일보",
-      "link": "https://n.news.naver.com/mnews/article/353/0000057771?sid=102"
-    },
-    {
-      "category": "bitcoin",
-      "pubDate": "2026-12-26T01:14:00+09:00",
-      "title": "美 하원 원내총무 에머, '블록체인 규제 명확성 법안' 독립 재발의 예고...",
-      "snippet": "26일 오전 1시 기준 국내 원화거래소 업비트에서 비트코인(BTC)은 전일보다 0.6% 오른 6,650만원대, 이더리움(ETH)은 0.9% 오른 212만원대에 거래됐다. 같은 시각 코인게코에서 비트코인은 4만9,300달러대를 나타냈다. 투자심리...",
-      "domain": "jemin.com",
-      "source": "jemin.com",
-      "link": "https://www.jemin.com/news/articleView.html?idxno=855206"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:13:00+09:00",
-      "title": "달러 올해 7.9% 뛰며 4년래 최대 상승…몸값 높인 원화가치 역주행, 7.8%...",
-      "snippet": "인공지능(AI) 투자 열풍에 따른 미국의 견조한 경제성장과 추가 금리 인상 전망이 맞물린 결과다. 미국을... 미국의 3분기 경제성장률은 연율을 기준으로 4.3%를 기록했다. 금융시장에선 Fed의 내년 1월 기준금리 인상...",
-      "domain": "joongang.co.kr",
-      "source": "중앙일보",
-      "link": "https://n.news.naver.com/mnews/article/353/0000057770?sid=102"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:12:00+09:00",
-      "title": "[사설] 출산율 반등, 기업의 역할 더 커져야",
-      "snippet": "경제협력개발기구(OECD)에 따르면 자녀를 갖는 것이 필요하다고 여기는 25~49세 한국인의 비율은 2년 만에 61%에서 72%로 높아졌다. 현금 지원이 출산율에 미치는 효과가 제한적이라는 OECD의 분석을 감안하면 이런 인식...",
-      "domain": "kmib.co.kr",
-      "source": "국민일보",
-      "link": "https://n.news.naver.com/mnews/article/005/0001893526?sid=110"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:12:00+09:00",
-      "title": "“장날엔 왜 다닐까”…마을택시 운행표에 장날이 적힌 까닭",
-      "snippet": "한국농촌경제연구원은 2018년 보고서 ‘농촌 주민의 교통서비스 이용 여건과 개선 과제’에서 버스형 교통사업의 경우 장날처럼 수요가 집중되는 날 여러 읍·면을 운행하는 등 탄력적으로 운영할 필요가 있다고...",
-      "domain": "vegannews.co.kr",
-      "source": "vegannews.co.kr",
-      "link": "https://www.vegannews.co.kr/news/article.html?no=430318"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:11:00+09:00",
-      "title": "생애 첫 FA 신청→“수원 남고 싶다” 했는데…합의점 찾고도 지지부진...",
-      "snippet": "KT가 실제로 이러한 전략을 세울 수도 있겠으나 구단 또한 김민혁은 붙잡아야할 선수라는 공감대가 형성돼 있다. 지금의 강팀 KT가 있기까지 묵묵히 헌신한 김민혁은 시장경제 범주에서는 조금은 벗어나 있는 선수다.",
-      "domain": "osen.co.kr",
-      "source": "osen.co.kr",
-      "link": "https://m.sports.naver.com/kbaseball/article/109/0005658017"
-    },
-    {
-      "category": "bitcoin",
-      "pubDate": "2026-12-26T01:05:00+09:00",
-      "title": "비트코인 어찌하오리까…60% 폭락에 큰손들 셈법도 엇갈려",
-      "snippet": "비트코인 가격이 역대 최고가 대비 60% 넘게 떨어지면서 암호화폐 시장의 ‘큰손’들 셈법도 엇갈리고 있다. 사들인 가격의 반값에라도 비트코인을 팔아치우는 곳이 있는가 하면, 저가 매수 기회로 삼아 보유량을...",
-      "domain": "joongang.co.kr",
-      "source": "중앙일보",
-      "link": "https://n.news.naver.com/mnews/article/353/0000057767?sid=101"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:02:00+09:00",
-      "title": "카드 빚 1조3천억불 육박…빚 부담 줄이는 4가지 방법",
-      "snippet": "상당수 카드사는 경제적 어려움을 겪는 고객에게 일정 기간 이자율을 낮추거나 납부 조건을 조정하는 '하드십 프로그램(Hardship Program)'을 제공한다. 두 번째는 여러 신용카드 부채를 하나로 합치는 채무 통합(Debt...",
-      "domain": "koreadaily.com",
-      "source": "koreadaily.com",
-      "link": "https://www.koreadaily.com/article/20261225080030051"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-26T01:02:00+09:00",
-      "title": "모기지 수수료 면제 혜택, 업체들이 챙겼다",
-      "snippet": "연구 공동 저자인 와튼스쿨의 벤저민 키스 부동산학 교수는 “이 같은 상황은 좋은 취지로 마련된 정부 정책의 효과를 떨어뜨린다”며 “작은 금리 차이도 전체 대출 기간에 걸쳐 수천 달러의 추가 비용으로 이어질 수...",
-      "domain": "koreadaily.com",
-      "source": "koreadaily.com",
-      "link": "https://www.koreadaily.com/article/20261225080023163"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-26T01:02:00+09:00",
-      "title": "가업상속공제 받으려면, 최소 20년 경영해야",
-      "snippet": "프랜차이즈처럼 남의 기술로 사업하거나 부동산 임대소득, 이자·배당소득이 주된 소득이면 가업이 아니다. 기존에 비판받던 베이커리 카페도 전문 기술이나 노하우가 없으면 공제를 받을 수 없다. 가업 해당 여부는...",
-      "domain": "joongang.co.kr",
-      "source": "중앙일보",
-      "link": "https://n.news.naver.com/mnews/article/353/0000057766?sid=101"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T01:00:00+09:00",
-      "title": "中, 美 반도체 수출통제법 반발… \"단호히 반격\" 경고",
-      "snippet": "미국은 경제·무역·과학기술 문제를 정치화하고 무기화하는 행위를 중단해야 한다\"며 \"그렇지 않으면 중국은 반드시 단호히 반격할 것\"이라고 말했다. 궈 대변인은 해당 법안이 양국 정상 간 주요 합의와 경제·무역...",
-      "domain": "newscj.com",
-      "source": "newscj.com",
-      "link": "https://www.newscj.com/news/articleView.html?idxno=3460727"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:58:00+09:00",
-      "title": "잠수교 뚜벅뚜벅 축제 푸드트럭 상인들, 5300만원 기부",
-      "snippet": "한덕순 대표는 \"올해 '차 없는 잠수교 뚜벅뚜벅 축제'에 참가한 시민과 소상공인이 함께 만들어낸 경제적 성과를 바탕으로 의미 있는 모금과 기부를 직접 실천할 수...",
-      "domain": "breaknews.com",
-      "source": "breaknews.com",
-      "link": "http://www.breaknews.com/1264165"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:58:00+09:00",
-      "title": "서울시 올해 10대 뉴스 1위는 '한강 드론라이트쇼'",
-      "snippet": "'24시간 활력경제도시 서울'이 7위(8만6861표), 밤이면 '감사의 빛'으로... 특히 외국인 대상 투표에서는 '24시간 활력경제도시 서울'이 6804표(11.2%)를 얻어 1위를...",
-      "domain": "breaknews.com",
-      "source": "breaknews.com",
-      "link": "http://www.breaknews.com/1264160"
-    },
-    {
-      "category": "safety",
-      "pubDate": "2026-12-26T00:58:00+09:00",
-      "title": "서울시, 올겨울 첫 한파주의보에 24시간 비상근무",
-      "snippet": "따른 안전사고 예방에도 각별히 유의해 주시길 바란다\"고 말했다. break9874@naver.com *아래는 위 기사를 '구글 번역'으로 번역한 영문 기사의 [전문]입니다. '구글번역'은...",
-      "domain": "breaknews.com",
-      "source": "breaknews.com",
-      "link": "http://www.breaknews.com/1264161"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:50:00+09:00",
-      "title": "존 리 존리의부자학교 대표 \"주식투자 유일한 목적은 노후준비… 직접투...",
-      "snippet": "한국 경제와 자본시장에 근본적 해법이 필요한 때라고 진단했다. \"증안펀드는 마약 같은 처방\" 2026년 한 해... 경제협력개발기구(OECD) 회원국 중 한국은 제조업은 최상위권이지만 금융산업 경쟁력은 최하위권에 머물러...",
-      "domain": "weekly.chosun.com",
-      "source": "weekly.chosun.com",
-      "link": "https://n.news.naver.com/mnews/article/053/0000064157?sid=101"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:48:00+09:00",
-      "title": "원도심 마트는 닫히는데… 신도시는 대형 할인점 기대감",
-      "snippet": "26일 대구경북경제자유구역청 토지이용계획과 경북도민일보 취재를 종합하면 포항융합기술산업지구... 포항시의회 경제산업위원회 2026년도 행정사무감사보고서에 따르면 포항시 유통업상생발전협의회는 신규 위원...",
-      "domain": "hidomin.com",
-      "source": "hidomin.com",
-      "link": "https://www.hidomin.com/news/articleView.html?idxno=735392"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:46:00+09:00",
-      "title": "[2026년 공공기술기반 시장연계 창업탐색 지원사업(TeX-Corps) 원광대학교...",
-      "snippet": "대학·정부출연연구기관의 연구자들이 잠재고객 인터뷰를 통해 기술의 시장성을 검증하고, 연구 성과의 사회·경제적 의미와 가치를 체감할 수 있도록 지원한다. 원광대학교는 호남권 주관기관으로 선정돼...",
-      "domain": "magazine.hankyung.com",
-      "source": "magazine.hankyung.com",
-      "link": "https://magazine.hankyung.com/job-joy/article/202612262694d"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:45:00+09:00",
-      "title": "장성군, 지역관광 혁신 우수지역 선정…3억 확보",
-      "snippet": "지역경제 활성화와 관광산업의 새로운 도약을 이끌 정책을 대상으로 했다. 군은 광주권 의료관광협의회와 연계한 미용(뷰티), 의료·치유관광을 추진할 계획이다. 고창군과의 광역 협력체계도 단계적으로 구체화할...",
-      "domain": "jnilbo.com",
-      "source": "jnilbo.com",
-      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000096896"
-    },
-    {
-      "category": "safety",
-      "pubDate": "2026-12-26T00:42:00+09:00",
-      "title": "김천시설관리공단, 직원 아이디어로 '안전한 일터' 만든다",
-      "snippet": "분야별 최우수상에는 아차사고 사례 발굴 공모전에서 '실내체육관 외부 냉각탑 점검 중 추락 위험 발생으로 인한 개선'이, 안전보건 정책 제안 공모전에서는 '안전사고 발생 시 신속한 대피를 위한 피난안내도 동선...",
-      "domain": "hidomin.com",
-      "source": "hidomin.com",
-      "link": "https://www.hidomin.com/news/articleView.html?idxno=735391"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:40:00+09:00",
-      "title": "[2026년 공공기술기반 시장연계 창업탐색 지원사업(TeX-Corps) 원광대학교...",
-      "snippet": "대학·정부출연연구기관의 연구자들이 잠재고객 인터뷰를 통해 기술의 시장성을 검증하고, 연구 성과의 사회·경제적 의미와 가치를 체감할 수 있도록 지원한다. 원광대학교는 호남권 주관기관으로 선정돼...",
-      "domain": "magazine.hankyung.com",
-      "source": "magazine.hankyung.com",
-      "link": "https://magazine.hankyung.com/job-joy/article/202612262691d"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:40:00+09:00",
-      "title": "빈소는 작게, 추모는 깊게… 장례가 달라진다",
-      "snippet": "과거엔 경제적 형편이 어렵거나 조문객이 거의 없는 사람들이 무빈소·소규모 장례를 택하는 경우가... 상조업체 ‘작은마침’의 최원준 장례 지도사는 “경제적으로 여유 있고 조문객도 충분히 올 수 있는 사람도 작은...",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017636?sid=102"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:39:00+09:00",
-      "title": "공무원 노후자금 굴리는 공제회도 이전 “투자 기회 줄어… 10년간 8조 ...",
-      "snippet": "10년간 경제적 순손실은 8조5886억원에 달할 것으로 추산됐다. 청사·전산 시스템 이전 비용과 운영비 증가, 투자 기회 감소에 따른 손실 등을 합산한 뒤 지방 이전에 따른 경제적 편익을 뺀 금액이다. 연구원은 이...",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017633?sid=101"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:39:00+09:00",
-      "title": "주민 설득해 1630억 청사 지었는데… 5년 만에 지방행",
-      "snippet": "5% \"이전 시 이직 고려\", 전문 인력 이탈 우려 정부가 지역 경제 활성화를 위해 1632억원을 들여 지은 서울... 2010년 2월에는 ‘복지부가 입주 공공기관을 유치하는 데 최대한 노력하고, 일자리를 만들어 지역 경제 발전에...",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017634?sid=102"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:38:00+09:00",
-      "title": "젠지 이스포츠, 인천광역시와 업무협약 체결… 본사 및 선수단 이전 협...",
-      "snippet": "이날 협약식에는 박찬대 인천광역시장과 조인권 인천경제자유구역청 차장, 젠지의 이승현 상무이사와... 젠지는 이번 업무협약을 계기로 인천경제자유구역청과 본사 및 선수단의 인천경제자유구역(IFEZ) 이전을...",
-      "domain": "gamechosun.co.kr",
-      "source": "gamechosun.co.kr",
-      "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229603"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:38:00+09:00",
-      "title": "“후배들아 고맙다, 따뜻한 국물 먹고 들어가”",
-      "snippet": "노씨는 “날이 추운데도 대학생들이 자유민주주의를 위해 자발적으로 모인 모습이 인상적이었다”며 “나 역시 부산대 경제통상대학원에서 석사 과정을 마친 동문으로서 밤늦게까지 자리를 지킨 후배들에게 따뜻한 밥...",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017630?sid=102"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:38:00+09:00",
-      "title": "[2026년 공공기술기반 시장연계 창업탐색 지원사업(TeX-Corps) 원광대학교...",
-      "snippet": "대학·정부출연연구기관의 연구자들이 잠재고객 인터뷰를 통해 기술의 시장성을 검증하고, 연구 성과의 사회·경제적 의미와 가치를 체감할 수 있도록 지원한다. 원광대학교는 호남권 주관기관으로 선정돼...",
-      "domain": "magazine.hankyung.com",
-      "source": "magazine.hankyung.com",
-      "link": "https://magazine.hankyung.com/job-joy/article/202612262690d"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-26T00:37:00+09:00",
-      "title": "올 겨울 전남 광주 아파트 시장 곤두박질…5주째 하락",
-      "snippet": "5주 내내 반등 없었다…북구 0.16%·서구 0.13% 하락 26일 한국부동산원이 최근 발표한 '12월 3주(21일 기준) 주간 아파트가격 동향'에 따르면 전남광주 아파트 매매가격은 전주보다 0.04% 하락했다. 11월 넷째 주(-0.01...",
-      "domain": "jnilbo.com",
-      "source": "jnilbo.com",
-      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098155"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:36:00+09:00",
-      "title": "돈을 왜 갚아요? 빚투로 2억 날렸는데 90% 감면받아",
-      "snippet": "경제적 어려움에 처한 이들의 재기를 돕기 위한 제도가 빚을 내 투자했다가 실패한 일명 ‘빚투족’ 구제... 강성진 고려대 경제학과 교수는 “진정한 포용이 되려면 무분별한 투자에 나선 사람과 실제로 정책적 도움이...",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017618?sid=102"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:35:00+09:00",
-      "title": "공정위 ‘담합 엄벌주의’… 기업들, 과징금 폭탄에 줄소송",
-      "snippet": "◇과징금 취소 소송 잇따라 지난 8월 올해 과징금 부과 액수 1위인 은행·증권사의 국고채 입찰 사건 담합 여부를 따지는 공정위 전원회의에서 재정경제부 담당 실장은 “일반적인 시장 담합과는 구별해 봐달라”는...",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017613?sid=101"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:35:00+09:00",
-      "title": "KB·신한·하나·우리금융, 포용금융 전담 조직 강화",
-      "snippet": "하나금융은 소상공인·자영업자·청년 등의 채무 조정과 신용 회복, 경제적 자립을 지원하기 위해 ESG(환경·사회·지배 구조) 본부를 ESG·포용금융본부로 확대 개편했다. 신한금융은 지난해 말 그룹 생산적 금융...",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017615?sid=101"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:35:00+09:00",
-      "title": "“널 박살 내겠다”… 욕설·몸싸움 난무하는 트럼프 참모들",
-      "snippet": "펄티는 지난해 9월에는 트럼프 행정부의 경제 사령탑인 스콧 베선트 재무장관과도 ‘뒷담화’ 건으로 충돌했다. 당시 베선트는 트럼프 측근 수십 명이 참석한 워싱턴 DC 사교 클럽 ‘이그제큐티브 브랜치’의 한...",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017611?sid=104"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-26T00:35:00+09:00",
-      "title": "대통령·장관, 전월세 매물 늘고 있다지만… 주산연 “내년에도 수도권...",
-      "snippet": "주산연은 지난 23일 내년 부동산 시장 전망을 발표하며 “최근 전세 매물이 늘었다는 말이 있지만, 2020년... 하지만 부동산 플랫폼 ‘아실’에 따르면 25일 기준 서울 아파트 전·월세 매물은 4만4332건으로 2년 전...",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017616?sid=101"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:34:00+09:00",
-      "title": "‘크리스마스 기적’ 흥남 철수 이끈 항해사… 76년만에 韓 피란민들과...",
-      "snippet": "스미스씨는 “그때의 한국이 지금은 모두가 부러워하는 경제 대국이 됐다는 사실이 정말 놀랍다”고 했다. 큐레이터 김지수씨는 “당시 구조된 이들의 후손은 현재 100만명이 넘는다”며 “철수 작전을 수행한 이들은...",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017598?sid=104"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:34:00+09:00",
-      "title": "[2026년 공공기술기반 시장연계 창업탐색 지원사업(TeX-Corps) 원광대학교...",
-      "snippet": "사회·경제적 의미와 가치를 체감할 수 있도록 지원한다. 원광대학교는 호남권 주관기관으로 선정돼... 경제학을 전공하고 다양한 사회 경험을 쌓은 후, 기술과 산업을 연결하는 분야에 관심을 갖게 되어 대학원에...",
-      "domain": "magazine.hankyung.com",
-      "source": "magazine.hankyung.com",
-      "link": "https://magazine.hankyung.com/job-joy/article/202612262688d"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:33:00+09:00",
-      "title": "“지식 재산 잃고 싶지 않다면 中에 공장 세우지 말라”",
-      "snippet": "이들은 국가가 주도한 전례 없는 기술 탈취 공작이 없었다면 중국이 이토록 빠르게 경제·군사 강국으로 부상하지 못했을 것이라고 주장한다. 반도체부터 방위 산업, 화학, 농업에 이르기까지 광범위한 기술 탈취 사례를...",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017593?sid=103"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:33:00+09:00",
-      "title": "[한줄읽기] ‘아시리아’ 외",
-      "snippet": "●AGI경제(전호겸 지음)=지능 자체를 구매하고 구독하는 시대엔 기업의 채용·임금·비용 구조·시장 권력은 어떻게 바뀔까. 범용 AI(AGI) 경제 시대에 인간이 지능에 종속되지 않고 삶과 경제의 주도권을 확보할 방법을...",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017592?sid=103"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:33:00+09:00",
-      "title": "[북카페] ‘참을 수 없는 귀여움’ 외",
-      "snippet": "저자는 경제와 사회 정책 분야를 주로 취재해 온 일간지 기자 황보연, 돌베개, 2만4000원. 뇌 전쟁 뇌를 읽는 신경 기술은 인간의 삶을 어떻게 바꿀까. 그 과정에서 우리의 자유와 권리는 보장될까. 저자는 기술이 가져올...",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017586?sid=103"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:33:00+09:00",
-      "title": "‘K방산’ 원조는 태종·세종·문종… 火車 만들고 화약 무기 체계화",
-      "snippet": "태종 7년에 화약 성능 2배 높이고 세종대왕이 화포 정확도 높였지만 경제력 약해 외세의 침략 이어져... 군사 기술에 비해 경제력이 약했기 때문이다. 대규모 전쟁에 대비할 만큼의 상비군을 평시에 유지하는 것은 당시...",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017590?sid=103"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:33:00+09:00",
-      "title": "韓 시민사회는 약하다… 타인과 공존하는 것에",
-      "snippet": "6·25 직후 베이비부머 세대로 태어난 그는 대학 시절 현장 조사를 위해 찾아간 산업공단에서 같은 세대 청년들이 경제 성장의 주역으로 일하는 것을 보고, 세상사의 이면에 놓인 사회 구조와 변동의 원리를 탐구하는 길을...",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017589?sid=103"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:32:00+09:00",
-      "title": "“산을 만나면 길을 낸다”",
-      "snippet": "개인에게도 건강 문제나 경제적 어려움, 취업난 등 넘어야 할 산이 적지 않습니다. 산을 없앨 수는 없습니다. 산을 넘기로 했다면 높이와 산세에 따라 오르는 방법도 달라져야 합니다. 산을 넘는 것만이 능사는 아닙니다....",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017578?sid=102"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:32:00+09:00",
-      "title": "[K-컬처가 여는 스마트관광의 미래 (13)] K-뷰티가 바꾸는 여행(下): 아름...",
-      "snippet": "[정리=최봉 산업경제 전문기자] ◀ 정남호(Namho Chung) ▶ 성균관대학교 경영학박사 / 경희대학교 호텔관광대학 교수 / 경희대학교 스마트관광연구소장 / 경희대학교 스마트관광원 교수 / 한국지식경영학회장 / (전)...",
-      "domain": "news2day.co.kr",
-      "source": "news2day.co.kr",
-      "link": "https://www.news2day.co.kr/article/20261225500055"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:32:00+09:00",
-      "title": "까르띠에 대신 ‘까르띠에맛’ 산다",
-      "snippet": "패션 업계 관계자는 “예전에는 비싼 명품을 통해 자신의 경제력을 과시하려 했다면, 최근엔 적은 돈으로... 어떤 명품을 본뜬 제품인지 알아볼 만큼 패션에 대한 지식이 있으면서도 저렴한 대체품을 선택할 만큼 경제적...",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017580?sid=102"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:32:00+09:00",
-      "title": "[책꽂이] 장애와 슈퍼히어로 外",
-      "snippet": "중국의 첩보전(데이비드 R 셰드·앤드루 배저 지음, 김세영 옮김, 플래닛미디어)=부제 ‘중국의 놀라운 경제... 최태원의 질문(최태원 지음, 플랫폼9와3/4 엮음, 위즈덤하우스)=부제 ‘한국 경제에 던지는 35개의 진단과...",
-      "domain": "joongang.co.kr",
-      "source": "중앙일보",
-      "link": "https://n.news.naver.com/mnews/article/353/0000057748?sid=103"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:32:00+09:00",
-      "title": "[창] 잊혀진 유산",
-      "snippet": "오늘날 서울에서 멀어진다는 건 정치·경제·행정·문화·의료에 이르기까지 수많은 공공재로부터 정확히 같은 거리만큼 멀어진다는 의미다. 노인과 외국인들만으로 간신히 채워가는, 쇠퇴하는 도시의 풍경은 수도권...",
-      "domain": "kmib.co.kr",
-      "source": "국민일보",
-      "link": "https://n.news.naver.com/mnews/article/005/0001893521?sid=110"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:32:00+09:00",
-      "title": "[2026년 공공기술기반 시장연계 창업탐색 지원사업(TeX-Corps) 원광대학교...",
-      "snippet": "대학·정부출연연구기관의 연구자들이 잠재고객 인터뷰를 통해 기술의 시장성을 검증하고, 연구 성과의 사회·경제적 의미와 가치를 체감할 수 있도록 지원한다. 원광대학교는 호남권 주관기관으로 선정돼...",
-      "domain": "magazine.hankyung.com",
-      "source": "magazine.hankyung.com",
-      "link": "https://magazine.hankyung.com/job-joy/article/202612262687d"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:31:00+09:00",
-      "title": "지구 비밀 여는 열쇠…암석들의 드라마",
-      "snippet": "암석들이 주연인 지질학이 이 책의 배경인데 그 속에는 인문학과 경제학, 생태학 등 다양한 분야가 녹아 있다. 40억 년의 장구한 지구 역사를 문자로 기록한 책은 당연히 없지만 우리가 늘 접하는 암석들은 지구의 비밀을...",
-      "domain": "joongang.co.kr",
-      "source": "중앙일보",
-      "link": "https://n.news.naver.com/mnews/article/353/0000057746?sid=103"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:31:00+09:00",
-      "title": "“애들은 가라” 50~70세 여행객 모집",
-      "snippet": "경제력을 갖추고 적극적으로 여가를 즐기며 여행을 통해 새로운 인간관계를 맺으려는 중장년층이 늘었기 때문이다. 중장년층은 전통적으로 패키지여행의 주 고객이었지만, 여행사가 아예 젊은 층 참가를 제한하는...",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017571?sid=102"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:31:00+09:00",
-      "title": "쿠크다스 주며 수사했다고 검사 면직… 판사도 ‘제2의 박상용’ 나온다",
-      "snippet": "진짜 이유는 이 검사가 유재수 전 부산시 경제부시장 감찰 무마 건으로 조국 전 법무부장관을 기소한 바 있고, 그가 소속된 수원지검이 이 전 부지사의 쌍방울 대북 송금을 다루는 곳이기 때문이 아니었을까? 결국 이...",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017568?sid=102"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:31:00+09:00",
-      "title": "2026년, 대한민국의 영광과 상처",
-      "snippet": "또한, 수출 증대에 따른 경제성장에도 불구하고 그 성과가 모든 국민에게 고르게 돌아가지 아니하고, 내수... 미국의 프리덤하우스(Freedom House)의 ‘세계 자유 보고서’나 영국의 시사 경제 전문지 이코노미스트의...",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017569?sid=102"
-    },
-    {
-      "category": "safety",
-      "pubDate": "2026-12-26T00:31:00+09:00",
-      "title": "“돈 드는 헬스장 대신 산스장 갑니다”",
-      "snippet": "최헌혁 강원대 체육교육과 교수는 “심야처럼 사람이 없는 시간대에는 무리하지 않는 범위에서 운동 강도를 조절하는 식으로 안전사고를 예방할 필요가 있다”고 했다.",
-      "domain": "chosun.com",
-      "source": "조선일보",
-      "link": "https://n.news.naver.com/mnews/article/023/0004017565?sid=102"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:28:00+09:00",
-      "title": "대우건설, 보령시와 수소연료전지 사업 협력...안산 발전소 3단계도 추...",
-      "snippet": "대우건설은 지난 21일 보령시, ㈔한국수소연료전지산업협회와 신재생에너지사업 육성과 지역경제 활성화를 위한 업무협약을 체결했다고 26일 밝혔다. 에너지산업 구조 전환에 대응하고 새로운 사업 기회를 찾기 위한...",
-      "domain": "bizwnews.com",
-      "source": "bizwnews.com",
-      "link": "http://www.bizwnews.com/news/articleView.html?idxno=156469"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:28:00+09:00",
-      "title": "[2026년 공공기술기반 시장연계 창업탐색 지원사업(TeX-Corps) 원광대학교...",
-      "snippet": "과정에서 경제적·환경적 부담이 발생하고 있습니다. 저희 팀은 이러한 문제에 주목했습니다. 가공 과정에서... 새로운 경제적 가치를 창출할 수 있다고 생각했습니다. 이에 유자박의 소재적 특성과 다공성 구조에 주목해...",
-      "domain": "magazine.hankyung.com",
-      "source": "magazine.hankyung.com",
-      "link": "https://magazine.hankyung.com/job-joy/article/202612262685d"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:28:00+09:00",
-      "title": "안갯속 빠진 2027년 뉴욕증시… S&P 500 전망치 7,000∼9,000",
-      "snippet": "시장에서는 내년에도 AI 투자 열기의 지속 여부가 미국 경제와 증시의 명운을 가를 최대 분수령이 될 것으로 보고 있다. 올해 예상을 웃돈 AI 투자는 에너지 가격 폭등의 충격을 흡수하며 경제를 떠받치는 버팀목 역할을...",
-      "domain": "dailysportshankook.co.kr",
-      "source": "dailysportshankook.co.kr",
-      "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437150"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:27:00+09:00",
-      "title": "[토요칼럼] 반도체 호황이 남겨야 할 것",
-      "snippet": "2027년 경제성장률 4%대, 1인당 국내총생산(GDP) 5만달러…. 최근 신문 지면을 화려하게 장식한 숫자들이다.... 반도체 호황은 우리 경제가 체질을 바꿀 귀한 시간과 재원을 동시에 벌어주고 있다. 중국 저가 공세에 밀린...",
-      "domain": "hankyung.com",
-      "source": "한국경제",
-      "link": "https://n.news.naver.com/mnews/article/015/0005369924?sid=110"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:27:00+09:00",
-      "title": "정답 찾는 능력이 왜 약점이 될까",
-      "snippet": "더 많은 사회·경제적 요인이 복합적으로 작용할 수 있기 때문이다. 또 명확한 기준과 정답이 필수적인 영역에서조차 ‘다름’이나 ‘열린 해답’을 요구할 수도 없을 것이다. 그럼에도 유능한 개인들이 모여 무능한 조직을...",
-      "domain": "joongang.co.kr",
-      "source": "중앙일보",
-      "link": "https://n.news.naver.com/mnews/article/353/0000057739?sid=103"
-    },
-    {
-      "category": "safety",
-      "pubDate": "2026-12-26T00:26:00+09:00",
-      "title": "한화오션 거제조선소서 40대 노동자 추락사",
-      "snippet": "A씨는 사고 당시 안전장구를 착용하고 있었던 것으로 알려졌다. 한화오션 노조는 사고 당일 오후 6시 15분부터 전사 작업중지 조치를 내리고 비상근무 체계에 돌입했다. 한화오션 측은 \"관계 기관의 사고 원인 조사에...",
-      "domain": "safetimes.co.kr",
-      "source": "safetimes.co.kr",
-      "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248988"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:25:00+09:00",
-      "title": "안 팔리는 책 산더미라도, 10% 이상 할인 못하는 까닭",
-      "snippet": "같은 물건엔 같은 가격 ‘일물일가 법칙’ 경제학의 관점에서 볼 때 책은 좀 독특한 물건이다. 우선 완벽하게... 경제학에서는 이런 제도를 ‘재판매가격 유지 제도’라고 부른다. 유통 단계가 어떻게 되든 관계없이 최종...",
-      "domain": "joongang.co.kr",
-      "source": "중앙일보",
-      "link": "https://n.news.naver.com/mnews/article/353/0000057737?sid=110"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:25:00+09:00",
-      "title": "주간 THE WALL STREET JOURNAL",
-      "snippet": "워시 의장은 최근 “월가는 저금리를 원하지만 실물경제에 필요한 건 화폐가치의 안정”이라고... 창업 열기는 미국 경제 전반으로 확산하고 있다. 위원회가 조사한 19개 업종 모두에서 팬데믹 이전보다 창업 신청이...",
-      "domain": "hankyung.com",
-      "source": "한국경제",
-      "link": "https://n.news.naver.com/mnews/article/015/0005369922?sid=110"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-26T00:24:00+09:00",
-      "title": "SBI·FPT·GELEX, VIXEX 지분 49% 맞손…베트남 시범 5곳 중 개장은 없다",
-      "snippet": "산업 제조, 인프라, 부동산, 금융 서비스 사업을 한다. 연결 자산은 지난 9월 말 기준 83조 3,800억 동(약 4조 2,500억 원, 1,000동 51원 기준)이다. GELEX의 Nguyen Van Tuan 회장은 별도 입장문에서 블록체인 발전에는...",
-      "domain": "wikitree.co.kr",
-      "source": "wikitree.co.kr",
-      "link": "https://www.wikitree.co.kr/articles/1186463"
-    },
-    {
-      "category": "safety",
-      "pubDate": "2026-12-26T00:24:00+09:00",
-      "title": "[오늘의 날씨] 영하 16도 ‘북극 한파’… 충남·호남·제주 폭설, 수도...",
-      "snippet": "5~5.0m, 서해 앞바다 1.0~3.5m, 남해 앞바다 0.5~2.5m로 매우 높게 일겠으며, 동해안과 부산·거제 동쪽 해안에는 너울에 의한 높은 물결이 방파제나 해안도로를 넘을 수 있어 해안가 안전사고에 각별히 주의해야 한다.",
-      "domain": "news-s.kr",
-      "source": "news-s.kr",
-      "link": "https://news-s.kr/view.html?id=L261226001724b578"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:22:00+09:00",
-      "title": "‘2027 KLPGA 루키’ 이사랑 “이름처럼 사랑받는 선수 될래요”",
-      "snippet": "그는 “어머니께서 혼자 저와 동생을 키우시며 정말 고생이 많으셨다”며 “남들보다 어렵고 경제적으로 부족하게 운동을 했지만, 그럼에도 골프를 하고 싶은 마음이 컸고 고생하시는 어머니를 보며 더 악착같이...",
-      "domain": "kmib.co.kr",
-      "source": "국민일보",
-      "link": "https://m.sports.naver.com/golf/article/005/0001893518"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:22:00+09:00",
-      "title": "[2026년 공공기술기반 시장연계 창업탐색 지원사업(TeX-Corps) 원광대학교...",
-      "snippet": "하지만 현재 백금(Pt)과 같은 고가의 귀금속 촉매에 대한 의존도가 높아 경제성 확보에 어려움이 있습니다.... 사회·경제적 의미와 가치를 체감할 수 있도록 지원한다. 원광대학교는 호남권 주관기관으로 선정돼...",
-      "domain": "magazine.hankyung.com",
-      "source": "magazine.hankyung.com",
-      "link": "https://magazine.hankyung.com/job-joy/article/202612262684d"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:20:00+09:00",
-      "title": "놔두면 인류 멸망? 규제하면 경제 공황?...AI 어쩌나",
-      "snippet": "반면 자칫 AI에 대한 무리한 규제가 오히려 세계 경제에 큰 혼란을 줄 수 있다는 반론도 작지 않습니다.... 일부 전문가들은 AI 투자가 전 세계 경제를 떠받쳐 온 상황에서 섣부른 규제로 투자 열기가 꺾일 경우 대공황처럼...",
-      "domain": "ytn.co.kr",
-      "source": "YTN",
-      "link": "https://n.news.naver.com/mnews/article/052/0002451974?sid=104"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:20:00+09:00",
-      "title": "트럼프가 흔든 보수 정체성, 2028대선 앞 ‘생존 시험대’에",
-      "snippet": "국가보수주의와 경제 포퓰리즘을 결합해 노동계층의 지지를 규합한다는 면에선 아르헨티나의 페로니즘을... 전통적 자유시장주의와 거리를 두고 국가의 경제 개입에 정당성을 부여한 것이다. 그 점에선 밴스와 큰...",
-      "domain": "joongang.co.kr",
-      "source": "중앙일보",
-      "link": "https://n.news.naver.com/mnews/article/353/0000057735?sid=102"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:20:00+09:00",
-      "title": "[사설] 반발 거센 공공기관 이전…3~4개 지역으로 집중 검토하길",
-      "snippet": "지금이라도 선택과 집중이 확실하게 이뤄지는 쪽으로 지방이전 정책을 재검토할 필요가 있다. 경제·산업 생태계와 직원 정주 환경을 확실하게 조성하는 지방이전이어야 노조도 설득할 수 있다.",
-      "domain": "hankyung.com",
-      "source": "한국경제",
-      "link": "https://n.news.naver.com/mnews/article/015/0005369919?sid=110"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-26T00:20:00+09:00",
-      "title": "블랙핑크 리사, 성북동 한국집부터 태국·미국집까지…글로벌 부동산 보...",
-      "snippet": "그룹 블랙핑크 리사가 세계 곳곳에 있는 자신의 거주지를 언급했다. 25일 방송된 SBS '무엇이든 해줄지니-비서진'에서는 김광규와 이서진이 'my 스타' 리사를 만나기 위해 미국으로 향한 모습이 그려졌다. 이날 리사는 \"한국...",
-      "domain": "stoo.com",
-      "source": "stoo.com",
-      "link": "http://www.stoo.com/article.php?aid=110552821433"
-    },
-    {
-      "category": "safety",
-      "pubDate": "2026-12-26T00:20:00+09:00",
-      "title": "한화오션 거제사업장서 작업 중 추락…40대 노동자 사망",
-      "snippet": "A씨는 사고 당시 안전 장구류를 착용하고 있었던 것으로 알려졌다. 사고 발생 후 한화오션지회는 이날 오후 6시 15분부터 전사 작업을 중지하고 비상근무 체계에 들어갔다. 고용노동부 등 관계 기관은 사고 경위와 원인을...",
-      "domain": "pointdaily.co.kr",
-      "source": "pointdaily.co.kr",
-      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331404"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:16:00+09:00",
-      "title": "[로스 그레고리의 굿데이 코리아] 韓·호주, 이제는 무역 넘어 투자로",
-      "snippet": "내년 상반기로 예정된 이재명 대통령의 호주 방문은 한·호주 경제 관계를 한 단계 끌어올릴 좋은 기회다. 이제는 교역 중심의 협력에서 벗어나 투자를 양국 경제 관계의 핵심 축으로 삼아야 할 때다. 상호 보완적인 양국...",
-      "domain": "hankyung.com",
-      "source": "한국경제",
-      "link": "https://n.news.naver.com/mnews/article/015/0005369916?sid=110"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:16:00+09:00",
-      "title": "김우순 원광대학교 실험실창업혁신단장, “연구실에 머물러 있는 우수한...",
-      "snippet": "사회·경제적 의미와 가치를 체감할 수 있도록 지원한다. 텍스코어 실험실창업탐색팀은 이공계 대학원생... 장기적으로는 일자리 창출과 지역 경제 활성화로 이어지길 기대합니다.” 내년 목표는 무엇인가요 “올해...",
-      "domain": "magazine.hankyung.com",
-      "source": "magazine.hankyung.com",
-      "link": "https://magazine.hankyung.com/job-joy/article/202612262681d"
-    },
-    {
-      "category": "bitcoin",
-      "pubDate": "2026-12-26T00:16:00+09:00",
-      "title": "코인베이스, 성탄절 버그로 법인 자금 털렸다 인정…8,000만 달러 연관성...",
-      "snippet": "나머지는 코인베이스가 발행하는 래핑 비트코인(비트코인을 토큰화한 자산)인 cbBTC였다.MLM에 따르면 인출을 한 주체는 이후 이 자산을 약 3만 8,000 ETH와 1,870만 DAI로 바꿨다. 이더리움 물량은 당시 가치로 6,100만...",
-      "domain": "wikitree.co.kr",
-      "source": "wikitree.co.kr",
-      "link": "https://www.wikitree.co.kr/articles/1186462"
-    },
-    {
-      "category": "bitcoin",
-      "pubDate": "2026-12-26T00:16:00+09:00",
-      "title": "비트버니 퀴즈 12월 26일 정답은",
-      "snippet": "비트버니 오늘의 상식 퀴즈는 매일 오전 0시부터 하루동안 진행되는 퀴즈로 정답을 맞출 시 최대100C(코인)을 획득할 수 있다. 2026년 12월 26일 비트버니 퀴즈 문제는 'OOOO란, 실직 등으로 연금 보험료를 내지 못했던 기간의...",
-      "domain": "namdonews.com",
-      "source": "namdonews.com",
-      "link": "https://www.namdonews.com/news/articleView.html?idxno=933047"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-26T00:15:00+09:00",
-      "title": "참모들과 ‘근거리 소통’… 각종 회의 생중계로 시민과 접점 확대",
-      "snippet": "부동산과 관련해 인천 계양구, 서울 성북구·은평구·영등포구 현장을 찾아 상황을 직접 점검했다. 3대... 취임 초기 해외 순방 성과를 소개하거나 외국 정상들과 인사를 주고받는 공간으로 활용했던 X는 대통령이 부동산...",
-      "domain": "kmib.co.kr",
-      "source": "국민일보",
-      "link": "https://n.news.naver.com/mnews/article/005/0001893516?sid=100"
-    },
-    {
-      "category": "safety",
-      "pubDate": "2026-12-26T00:14:00+09:00",
-      "title": "[날씨] 수도권, 전지역 한파특보 발표· · ·기온 어제보다 10℃ 이상 뚝",
-      "snippet": "이 밖에도, 오늘(26일)까지 서울시, 인천시, 경기도에 바람이 순간풍속 55km/h(15m/s) 안팎으로 강하게 부는 곳이 있겠으니 시설물 관리와 안전사고에 각별히 유의하기 바라며, 앞으로 발표하는 기상정보를 참고하기...",
-      "domain": "gukjenews.com",
-      "source": "gukjenews.com",
-      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793198"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:12:00+09:00",
-      "title": "네이버클라우드 해킹 공격",
-      "snippet": "연합뉴스는 23일 인지와 동시에 신고했다고 전했고, 한국경제는 24일 개인정보보호위원회와 KISA에... 한국경제는 NHN에 이어 네이버클라우드도 침해사고를 겪었다고 전했다. 공공 고객사 관리자 정보가 노출되면 사칭...",
-      "domain": "bntnews.co.kr",
-      "source": "bntnews.co.kr",
-      "link": "https://www.bntnews.co.kr/article/view/bnt202612260005"
-    },
-    {
-      "category": "safety",
-      "pubDate": "2026-12-26T00:12:00+09:00",
-      "title": "[날씨] 경남권, 어제보다 10℃ 가량 큰 폭 · · ·곳곳에 냉동고 한파",
-      "snippet": "한편, 내일(27일)까지 달의 인력이 강해 바닷물의 높이가 높은 기간으로, 만조 시간대에는 해수면 높이가 더욱 높아져 해안가 저지대를 중심으로 침수 가능성이 있겠으니, 안전사고와 시설물 관리 등에 유의하기...",
-      "domain": "gukjenews.com",
-      "source": "gukjenews.com",
-      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793197"
-    },
-    {
-      "category": "safety",
-      "pubDate": "2026-12-26T00:12:00+09:00",
-      "title": "[날씨] 충북, 순간풍속 55km/h 강풍· · ·오늘과 내일 비 또는 눈",
-      "snippet": "오늘과 내일 아침 기온은 어제 아침 기온보다 10℃가량 낮아지겠다. 한편, 오늘(26일)과 내일(26일) 바람이 순간풍속 55~70km/h(15~20m/s) 안팎으로 강하게 부는 곳이 있겠으니, 시설물 관리와 안전사고에 유의하기 바란다.",
-      "domain": "gukjenews.com",
-      "source": "gukjenews.com",
-      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793196"
-    },
-    {
-      "category": "bitcoin",
-      "pubDate": "2026-12-26T00:12:00+09:00",
-      "title": "바이낸스 월렛, 해킹 피해 구제기금 100만달러 조성…'전액 보상'은 장담...",
-      "snippet": "26일 0시 5분 업비트에서 비트코인(BTC)은 24시간 전보다 0.80% 오른 6,669만1,000원, 이더리움(ETH)은 1.19% 오른 212만5,000원, 엑스알피(리플)XRP는 0.73% 오른 1,098원, 솔라나(SOL)는 0.18% 오른 8만2,450원이다. 테더(USDT)는 1,347원이다....",
-      "domain": "jemin.com",
-      "source": "jemin.com",
-      "link": "https://www.jemin.com/news/articleView.html?idxno=855203"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:11:00+09:00",
-      "title": "국민연금 빼면 제자리…국내 ESG금융 성장세 '주춤'",
-      "snippet": "지침을 활용하는 기관 대부분(96.3%)이 녹색경제활동 적합성을 판단하는 데 도움이 된다고 응답했지만, 정작 녹색여신비율을 산출하는 기관은 중소기업은행, 한국산업은행, NH농협은행, NH농협생명, 삼성생명...",
-      "domain": "dailian.co.kr",
-      "source": "dailian.co.kr",
-      "link": "https://n.news.naver.com/mnews/article/119/0003170717?sid=101"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:11:00+09:00",
-      "title": "“금리 2~3회 인상 전망…최고 4% 갈 수도”",
-      "snippet": "━ 2027 한국 경제 진단-연구기관장 4인에게 듣다 내년 한국의 수출 증가율이 상반기 33.9%에서 하반기 -0.7%로 돌아설 것이라는 전망이 나왔다. 중앙SUNDAY가 경제 연구기관장 4명과 진행한 ‘2027 한국경제진단’ 지상...",
-      "domain": "joongang.co.kr",
-      "source": "중앙일보",
-      "link": "https://n.news.naver.com/mnews/article/353/0000057734?sid=102"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:10:00+09:00",
-      "title": "[2026년 공공기술기반 시장연계 창업탐색 지원사업(TeX-Corps) 원광대학교...",
-      "snippet": "대학·정부출연연구기관의 연구자들이 잠재고객 인터뷰를 통해 기술의 시장성을 검증하고, 연구 성과의 사회·경제적 의미와 가치를 체감할 수 있도록 지원한다. 원광대학교는 호남권 주관기관으로 선정돼...",
-      "domain": "magazine.hankyung.com",
-      "source": "magazine.hankyung.com",
-      "link": "https://magazine.hankyung.com/job-joy/article/202612262679d"
-    },
-    {
-      "category": "safety",
-      "pubDate": "2026-12-26T00:10:00+09:00",
-      "title": "[날씨] 강원도, 영하 20도 한파 지속· · ·바람불어 체감온도 배가",
-      "snippet": "그리고, 당분간 강원도에 바람이 순간풍속 55km/h(15m/s) 안팎(산지 70km/h(20m/s) 안팎)으로 강하게 부는 곳이 있겠으니, 비닐하우스 등 실외 설치 시설물 관리에 유의하기 바라며, 낙하물 등에 의한 안전사고에...",
-      "domain": "gukjenews.com",
-      "source": "gukjenews.com",
-      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793195"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:08:00+09:00",
-      "title": "[시사천국] 성탄특집② 1만 원부터 60만 원까지…케이크에도 '양극화' 생...",
-      "snippet": "▷아니, 그러니까 행동경제학 쪽이나 이런 쪽에. ▶예. 그거에 대한 부분들도 소비자 선택이나 의사결정론... ▷그러니까 어쨌든 소비자들이 어떻게 어떤 특정 경제 활동을 선택하는지, 그리고 그게 기업은 또 어떻게...",
-      "domain": "cpbc.co.kr",
-      "source": "cpbc.co.kr",
-      "link": "https://news.cpbc.co.kr/article/1177976?division=NAVER"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:08:00+09:00",
-      "title": "트럼프 “對中 칩 통제법 서명할 것”… 中 “단호히 반격”",
-      "snippet": "이는 전날 월스트리트저널(WSJ)에 법안이 미 반도체 산업과 경제에 타격을 주고 대규모 무역전쟁을 초래할 수 있다고 우려했던 것과 상반된다. 법안은 첨단 반도체의 대중국 수출 감독과 수출 칩 추적을 강화하고...",
-      "domain": "kmib.co.kr",
-      "source": "국민일보",
-      "link": "https://n.news.naver.com/mnews/article/005/0001893509?sid=104"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:08:00+09:00",
-      "title": "[시사천국] 성탄특집① 잠든 아이들을 위한 '야간 근무자' 산타클로스와...",
-      "snippet": "그리고 새벽 배송을 하는 것이 돈을 더 쳐주기 때문에 이 배송 자체가 내 자발적 경제적 이윤을 위해서 하는 거고 이거를 막으면 안 된다. 이렇게 얘기들을 하고 있거든요. 이거는 좀 어떻게 보십니까? ▶그런 분들이 있죠....",
-      "domain": "cpbc.co.kr",
-      "source": "cpbc.co.kr",
-      "link": "https://news.cpbc.co.kr/article/1177974?division=NAVER"
-    },
-    {
-      "category": "safety",
-      "pubDate": "2026-12-26T00:08:00+09:00",
-      "title": "[날씨] 대구/경북, 울릉도, 독도 30cm이상 폭설· · ·도로 살얼음판",
-      "snippet": "이 밖에도, 강풍특보가 발효된 울릉도.독도와 경북남동부(포항, 경주, 청도)는 당분간 바람이 순간풍속 70km/h(20m/s) 이상으로 매우 강하게 불겠으니, 시설물 관리와 안전사고에 각별히 유의하기 바란다. 한편...",
-      "domain": "gukjenews.com",
-      "source": "gukjenews.com",
-      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793194"
-    },
-    {
-      "category": "safety",
-      "pubDate": "2026-12-26T00:08:00+09:00",
-      "title": "[날씨] 대전/충남, 서해안 중심 많은 눈· · ·기온 영하 10℃ 안팎",
-      "snippet": "한편, 내일(27일)까지 달의 인력이 강해 바닷물의 높이가 높은 기간으로, 만조 시간대에는 해수면 높이가 더욱 높아져 해안가 저지대를 중심으로 침수 가능성이 있겠으니, 안전사고 등에 각별히 유의하기 바란다.",
-      "domain": "gukjenews.com",
-      "source": "gukjenews.com",
-      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793193"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-26T00:06:00+09:00",
-      "title": "[12월 다섯째주 분양동향] 전국 3,432가구 청약…영종·검단·청주·진주...",
-      "snippet": "26일 부동산 전문 리서치업체 리얼투데이에 따르면 다음 주에는 전국 10곳에서 총 3,432가구(통합공공임대주택·오피스텔·공공분양주택 포함, 행복주택 제외)가 청약 접수를 받는다. 수도권에서는 5곳, 총 1,698가구가...",
-      "domain": "srtimes.kr",
-      "source": "srtimes.kr",
-      "link": "http://www.srtimes.kr/news/articleView.html?idxno=221371"
-    },
-    {
-      "category": "safety",
-      "pubDate": "2026-12-26T00:06:00+09:00",
-      "title": "[날씨] 제주도, 많은 곳 20cm 이상 폭설· · ·일부지역 싸락우박",
-      "snippet": "한편, 내일(27일)까지 달의 인력이 강해 바닷물의 높이가 높은 기간으로, 만조 시간대에는 해수면 높이가 더욱 높아져 해안가 저지대를 중심으로 침수 가능성이 있겠으니, 안전사고 등에 각별히 유의하기 바란다.",
-      "domain": "gukjenews.com",
-      "source": "gukjenews.com",
-      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793192"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:04:00+09:00",
-      "title": "김광규, ‘모발이식’도 못하는데 더 빠졌다..이서진 “머리털이 없어”...",
-      "snippet": "그는 “과거는 경제적인 여유가 없었고, 지금은 심을 뒷머리 숱마저 생각보다 없다”라고 해 안타까움을 자아냈다. /mint1023@osen.co.kr [사진] ‘무엇이든 해줄지니-비서진’ 방송화면 캡처",
-      "domain": "osen.co.kr",
-      "source": "osen.co.kr",
-      "link": "https://m.entertain.naver.com/article/109/0005658002"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:04:00+09:00",
-      "title": "현대차, 러시아서 8천억대 금융자산 운용⋯연 868억원 이자수익",
-      "snippet": "러시아 경제매체 RBC의 기업정보에 따르면 현대모터 CIS의 2025년 매출액은 48억루블로 당기순손실은 약... 현대차는 지난 2022년 2월 러시아의 우크라이나 침공 이후 서방의 경제 제재와 부품 공급 차질로 같은 해 3월...",
-      "domain": "autodaily.co.kr",
-      "source": "autodaily.co.kr",
-      "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603244"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:03:00+09:00",
-      "title": "“돌보는 부모 편히 쉴 수 있어야 아픈 아이에게 기적 찾아와”",
-      "snippet": "글로벌 본부에서도 ‘경제적으로 발전한 한국에 왜 서울 하우스가 없느냐’고 묻곤 했다. 부지 확보가 쉬웠던 양산에서 먼저 시작한 제 판단의 우선순위가 어긋났다는 질책도 들었다. 다행히 초록우산어린이재단이...",
-      "domain": "joongang.co.kr",
-      "source": "중앙일보",
-      "link": "https://n.news.naver.com/mnews/article/353/0000057732?sid=102"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-26T00:03:00+09:00",
-      "title": "“아파트는 꿈도 못 꿔” 2030, 빌라 생존 매수…가격도 4억원 넘었다",
-      "snippet": "━ 부동산 규제 풍선 효과 연말을 맞은 국내 주택 매매 시장 분위기가 심상치 않다. 정부가 서울 전역과... 규제 일변도의 부동산 정책이 아파트 가격 폭등에 이은 빌라 가격 폭등이라는 ‘풍선 효과’를 일으키고...",
-      "domain": "joongang.co.kr",
-      "source": "중앙일보",
-      "link": "https://n.news.naver.com/mnews/article/353/0000057729?sid=101"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-26T00:02:00+09:00",
-      "title": "경기도 월세도 이젠 200만원?...임대차 매물 감소 영향",
-      "snippet": "부동산 빅데이터 업체 아실에 따르면 지난 23일 기준 경기도 전세 매물은 약 1만4300건으로 1년 전보다 22% 줄었다. 같은 기간 월세 매물도 25% 감소한 약 1만500건에 그쳤다. 토허제 등 정부의 부동산 규제가 매물 감소에...",
-      "domain": "theguru.co.kr",
-      "source": "theguru.co.kr",
-      "link": "https://www.theguru.co.kr/news/article.html?no=111459"
-    },
-    {
-      "category": "safety",
-      "pubDate": "2026-12-26T00:02:00+09:00",
-      "title": "[우리 집 패밀리카 안전성은?②] 美서 안전벨트 바꾼 현대차…한국서 파...",
-      "snippet": "세부적으로 △충돌안전성 85.3% △외부통행자안전성 79% △사고예방안전성 80.5%를 기록했다. 특히 어린이 충돌안전성 평가에서 10점 만점을 획득했다. 정면충돌안전성은 22점 만점에 21.817점, 측면충돌안전성은 14점...",
-      "domain": "theguru.co.kr",
-      "source": "theguru.co.kr",
-      "link": "https://www.theguru.co.kr/news/article.html?no=111547"
-    },
-    {
-      "category": "bitcoin",
-      "pubDate": "2026-12-26T00:02:00+09:00",
-      "title": "비트코인 5만 달러 찍었는데…최근 산 투자자는 왜 아직 20% 손실일까",
-      "snippet": "비트코인(BTC)이 성탄절 5만 달러를 다시 넘보며 반등했지만, 최근 몇 달 사이 시장에 들어온 투자자들은 평균 20% 가까운 손실 구간에 머물러 있다. 단기 보유자의 평균 매입가는 6만 1,404달러로, 24일 종가 4만 9...",
-      "domain": "coinreaders.com",
-      "source": "coinreaders.com",
-      "link": "http://coinreaders.com/281246"
-    },
-    {
-      "category": "bitcoin",
-      "pubDate": "2026-12-26T00:02:00+09:00",
-      "title": "비트코인 5만 달러 밟았지만…세일러 평단까진 아직 52% 남았다",
-      "snippet": "비트코인(BTC)이 성탄절 5만 달러 선을 다시 밟았지만, 세계 최대 비트코인 보유 기업 스트래티지(옛 마이크로스트래티지·MSTR)의 평균 매입 단가는 아직 한참 위에 있다. 스트래티지가 쥔 85만 5,000개의 평단은...",
-      "domain": "coinreaders.com",
-      "source": "coinreaders.com",
-      "link": "http://coinreaders.com/281247"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:01:00+09:00",
-      "title": "저무는 갈등의 해…'한미 상생의 빛'을 기다리며 [TF사진관]",
-      "snippet": "미국발 관세 갈등과 보호무역주의 확산, 지정학적 분쟁은 세계 경제의 불확실성을 키웠다. 자유무역과 개방을 기반으로 성장해 온 국제사회는 자국 우선주의와 경제 패권 경쟁 속에서 새로운 도전에 직면했다. 한국도...",
-      "domain": "tf.co.kr",
-      "source": "tf.co.kr",
-      "link": "https://n.news.naver.com/mnews/article/629/0000565393?sid=102"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-26T00:01:00+09:00",
-      "title": "[오늘의 운세] 2026년 12월 26일 별자리 운세",
-      "snippet": "대인관계운이나 계약·부동산 관련 결정은 오늘보다 흐름이 더 열리는 날로 미루는 것이 현명합니다. 긴장과 피로가 쌓이기 쉬운 날이니 저녁에 몸 전체를 이완시키는 루틴으로 회복을 앞당기는 것이 좋습니다. 잠자리에...",
-      "domain": "hankyung.com",
-      "source": "한국경제",
-      "link": "https://n.news.naver.com/mnews/article/015/0005369912?sid=103"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:00:00+09:00",
-      "title": "종잣돈 3000만원으로 4년 만에 5억 모은 주부…비결은?",
-      "snippet": "지난 23일 유튜브 채널 '전인구경제연구소'(구독자 129만명)에 출연한 김찬미 씨는 자신의 자산 형성 과정과 투자 원칙을 소개했다. 김 씨는 13년간 대학병원 간호사로 근무하다 2023년 7월 퇴사했으며 현재는 경제 전문...",
-      "domain": "newsis.com",
-      "source": "뉴시스",
-      "link": "https://n.news.naver.com/mnews/article/003/0014407046?sid=101"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:00:00+09:00",
-      "title": "존리 \"바닥 기다리다 기회 놓친다…장기·분산투자 정착해야\"",
-      "snippet": "존리 존리의투자학교 대표는 최근 유튜브 채널 딜사이트경제TV에 출연해 \"주식 투자는 바닥을 맞히는 게임이 아니다\"라며 \"장기적인 관점에서 꾸준히 투자하는 문화를 정착시켜야 한다\"고 강조했다. 존리 대표는 2026년 한국...",
-      "domain": "newsis.com",
-      "source": "뉴시스",
-      "link": "https://n.news.naver.com/mnews/article/003/0014407051?sid=101"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:00:00+09:00",
-      "title": "쇼핑·여행·로봇청소기까지…中 기업에 쌓이는 한국인 개인정보",
-      "snippet": "TV뉴시스는 여러 정보가 결합되면 개인의 경제 상황과 취향, 생활 습관까지 파악할 수 있어 2차 범죄로 이어질 위험도 커진다고 지적했다. 실제 해외에서는 해커들이 글로벌 숙박 예약 플랫폼 부킹닷컴의 입점 업체 계정을...",
-      "domain": "newsis.com",
-      "source": "뉴시스",
-      "link": "https://n.news.naver.com/mnews/article/003/0014407061?sid=101"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:00:00+09:00",
-      "title": "\"매도 기준 없으면 하락장서 또 당한다\"…전업 투자자가 전한 증시 교훈",
-      "snippet": "최근 전업 투자자이자 '캔들 차트 5대 분석 기법'의 저자인 성승현 작가는 구독자 약 56만명의 유튜브 채널 '경제 원탑'에 출연해 올해 증시를 \"역사상 유례를 찾아보기 힘든 급등장이 연출된 뒤 곧바로 급락한 어려운 장...",
-      "domain": "newsis.com",
-      "source": "뉴시스",
-      "link": "https://n.news.naver.com/mnews/article/003/0014407063?sid=101"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:00:00+09:00",
-      "title": "존리 \"코스피 5만 못 갈 이유 없다\"…노후 준비하려면 주식 '장기 투자'",
-      "snippet": "지난 23일 YTN 라디오 '경제통마늘'에 출연한 존리 존리의투자학교 대표는 개인 투자자들의 투자 행태에 대해... 존리 대표는 \"한국의 경제 금융은 은행과 보험이 주된 구조인데, 자산운용으로 변해야 한다\"며 \"은행이나...",
-      "domain": "newsis.com",
-      "source": "뉴시스",
-      "link": "https://n.news.naver.com/mnews/article/003/0014407057?sid=101"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:00:00+09:00",
-      "title": "[김대호 진단] 공짜 점심의 경제학 \"삼성전자 12월28일\"",
-      "snippet": "12월 28일 투자의 경제학: 삼성전자 배당의 비밀 연말이 되면 주식시장은 매년 거대한 심리전과 수급의... 금융경제학의 냉정한 시각으로 들여다보면, 배당은 결코 하늘에서 떨어지는 공짜 점심이 아니다. 12월 28일 매수...",
-      "domain": "g-enews.com",
-      "source": "g-enews.com",
-      "link": "https://www.g-enews.com/view.php?ud=202612251420142912906806b77b_1"
-    },
-    {
-      "category": "economy",
-      "pubDate": "2026-12-26T00:00:00+09:00",
-      "title": "[인터뷰]차강윤, 선과 악의 경계에 서서",
-      "snippet": "강건태는 뛰어난 성적과 성실함으로 학교에서 인정받지만, 경제적으로 어려운 환경에 놓인 인물이다. 자신의 미래를 위해 공부에 매진하면서도 생계를 위해 위험한 선택을 감수한다. 차강윤은 강건태에 대해 \"선과 악으로...",
-      "domain": "newsis.com",
-      "source": "뉴시스",
-      "link": "https://m.entertain.naver.com/article/003/0014407065"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-26T00:00:00+09:00",
-      "title": "이수만, 현금 271억에 산 청담동 땅…'450억 엑시트' 가능할까",
-      "snippet": "두고 부동산 업계의 관심이 쏠리고 있다. 최근 3년간의 공백을 깨고 신인 걸그룹을 데뷔 29시간 만에 음원 차트 1위에 올려놓으며 여전한 제작 감각을 증명한 그가 부동산 시장에서도 웃을 수 있을지 주목된다. 빌딩...",
-      "domain": "newsis.com",
-      "source": "뉴시스",
-      "link": "https://m.entertain.naver.com/article/003/0014407048"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-26T00:00:00+09:00",
-      "title": "[오늘의 운세] 12월 26일 띠별-별자리 운세",
-      "snippet": "금전운과 부동산운, 인복이 나란히 오르는 주간입니다. *특이사항 : 25일~26일에는 이동, 여행운이... 보통 부동산, 인프라, 가족 등 기반이 되는 영역에 집중함으로써 자산 가치 상승과 깊은 심리적 안정감을 획득할 수...",
-      "domain": "namdonews.com",
-      "source": "namdonews.com",
-      "link": "https://www.namdonews.com/news/articleView.html?idxno=933042"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-26T00:00:00+09:00",
-      "title": "먼데이 키즈 이진성, '풀대출' 6층 사옥 매입…\"생계형 건물주\"",
-      "snippet": "가수 먼데이 키즈의 이진성이 '생계형 건물주'로서의 현실적인 부동산 매입 과정과 녹록지 않은 사옥 관리 일상을 솔직하게 공개했다. 이진성은 최근 유튜브 채널 ‘진짜 이진성 (먼데이 키즈)’에 공개된 영상을 통해 지하...",
-      "domain": "newsis.com",
-      "source": "뉴시스",
-      "link": "https://m.entertain.naver.com/article/003/0014407060"
-    },
-    {
-      "category": "bitcoin",
-      "pubDate": "2026-12-26T00:00:00+09:00",
-      "title": "\"금리·AI·양자 삼중고… 내년 비트코인 향방, 결국 금리가 쥔다\"",
-      "snippet": "한때 12만달러를 웃돌던 비트코인이 고점 대비 약 60% 급락한 가운데, 2027년 가상자산 시장의 향방 역시 미국 연방준비제도(Fed)의 금리 방향성에 달렸다는 진단이 나왔다. 김민승 디지털엑스 리서치센터장은 22일 유튜브...",
-      "domain": "newsis.com",
-      "source": "뉴시스",
-      "link": "https://n.news.naver.com/mnews/article/003/0014407059?sid=101"
-    },
-    {
-      "category": "safety",
-      "pubDate": "2026-12-25T23:55:00+09:00",
-      "title": "전북자치도, 대설주의보 발효에 비상 1단계 가동",
-      "snippet": "적설 취약시설 안전관리, 한파 취약계층 보호 등 재난 피해 예방에 최선을 다하겠다\"며 \"도민께서도 기상 상황을 수시로 확인하고 외출 시 방한용품 착용과 빙판길 안전사고 예방 등 행동요령을 준수할 것\"을 당부했다",
-      "domain": "enewstoday.co.kr",
-      "source": "enewstoday.co.kr",
-      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508754"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-25T23:51:00+09:00",
-      "title": "뉴욕 맨해튼 저택 1819억에 팔려…단독주택 역대 최고가",
-      "snippet": "WSJ에 따르면 이번 거래 매도자는 글로벌 산업 복합기업 스탠더드 인더스트리스의 부동산 사업 부문인 윈터... 고급 부동산 시장이 위축될 수 있다는 우려가 나왔다. 그러나 맨해튼에서는 초고가 주택 거래가 활발하게...",
-      "domain": "munhwa.com",
-      "source": "문화일보",
-      "link": "https://n.news.naver.com/mnews/article/021/0002842592?sid=103"
-    },
-    {
-      "category": "realestate",
-      "pubDate": "2026-12-25T23:42:00+09:00",
-      "title": "한강벨트 집값 하락 확산…강남3구 이어 목동·여의도 소재 자치구도 약...",
-      "snippet": "서울 부동산시장의 변화에 관심이 집중된다. 기준금리 상승으로 주택 매수자의 금융비용 부담이 커진 가운데 상대적으로 가격이 높은 지역에서 하락세가 두드러지고 있다. 연합뉴스에 따르면 한국부동산원이 24일...",
-      "domain": "topstarnews.net",
-      "source": "topstarnews.net",
-      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309499"
-    },
-    {
-      "category": "safety",
-      "pubDate": "2026-12-25T23:36:00+09:00",
-      "title": "한화오션 40대 추락사 소식…거제조선소 반복된 사망사고, 안전대책은",
-      "snippet": "고용노동부는 현장에 근로감독관을 보내 사고 경위와 산업안전보건법 및 중대재해처벌법 위반 여부를 조사했다. 한화오션은 김희철 대표이사 명의의 사과문을 발표하고 사고 원인 규명과 유가족 지원, 안전관리 체계...",
-      "domain": "topstarnews.net",
-      "source": "topstarnews.net",
-      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309497"
-    },
-    {
-      "category": "safety",
-      "pubDate": "2026-12-25T23:32:00+09:00",
-      "title": "네이버클라우드 해킹, 관리자 정보 유출…NHN클라우드 이어 보안 비상",
-      "snippet": "○ 네이버클라우드 정보 유출, 국민 개인정보는 안전한가 이번 사고에서 유출된 것으로 확인된 정보는 NKS 구성에 필요한 관리자 계정의 이메일 주소와 전화번호 일부다. 네이버클라우드는 사고 영향이 공공기관용...",
-      "domain": "topstarnews.net",
-      "source": "topstarnews.net",
-      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309494"
     }
   ]
 }
